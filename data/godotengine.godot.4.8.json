@@ -1,6 +1,63 @@
 {
-    "generated_at": 1795793523516,
+    "generated_at": 1796391500777,
     "log": [
+        "5ba7e0ac415f3c73859c42241a0c4c174f7d29a1",
+        "56356289f0755af23d5e81a82df73a5965d9059e",
+        "52535d7ab25322f0c8e19d59c4f39913ea9f297c",
+        "a1b9a7dedf14d67d0d9fc4f517681553ddebb721",
+        "676e1dc1aef8b9c73e22eb7d81ae4b51a752b6d2",
+        "08fcfc8874506f1c9c29cde59ff140525d0dda18",
+        "1ef1e96c4757619fe0bd85559395fe466d6dc700",
+        "993ee88412af286bc720cf767d2f59ab647a4861",
+        "50e9a85fcbf84902b7c18766455a3f753be7be47",
+        "9d491e758002c48e3713882146085f074989fce4",
+        "8fb249ba4eb735ee5058c87df21a8a4ea65caa20",
+        "07032a77a4d4503e02fe9570c506b94ec2b0a362",
+        "b2bba19e91cfd284c2b207fd7327974f73502fb5",
+        "a98fd89c1d46bc47857fbf81b1c8a4a4ccd03e28",
+        "bf0795b7ab3a440cf1f85979ea5fcff322da94bf",
+        "053630ff6a3c0216c043f4387f6a51d4fce0922d",
+        "5f91ec81729b6b0ffadf42d58040270f09dc7a01",
+        "b9db20c98c17eb03bdc9bcf58b8e70d7f5691c01",
+        "8bcb7986fa6b08727bac7d1db32920af445bf508",
+        "9212719be68b2907edb1bffdcb2d81bc33ce5ff3",
+        "e6de95ff77b681b13b4e968e52dfdf55756c425c",
+        "d20f09a7b4aeaf89dc47f85c1076cc6a08bdf4db",
+        "de1183eb096b38789d9d0c723aa9fa53ed3414f7",
+        "50c856279c5818b707f7804d208d2ad7bede40c9",
+        "40be60ed71f431c4907e4e3f82607fd2d62f4387",
+        "01eb590e7fdc434ae2d00610d811372fc96815a0",
+        "8b027cc06d1b63220c145d1310781241fdb540bb",
+        "4c758321813c1c4a3d187c0c10ab6efa85623aac",
+        "71e588df8d79d1fb29fc8ad535f854f3b8defb63",
+        "277de86547d2db2477cf1c3bc4135c801bb064d0",
+        "0dcd8092104067b5764957938f03359932900efd",
+        "1a6d9a955997feff5f0a0b6e10794449dd063424",
+        "191b16dd3ed47f57f65e480d0c457e04127e5a0a",
+        "eb2c947eea47618c9b14f0fbfa6bd8e3524faca5",
+        "9df81242e8b3c21f7369562bf0c5d0294ff54858",
+        "ff14ff99cbdffa96ec1db33a8dfa4bfad6ce56ac",
+        "479151c185f1a4788df8ff3d89150cfab2619f8e",
+        "487f0b26079c01a207d70a382b7467e92b7644f0",
+        "55b39bd5f2ea06462abb4025a1f35d30e5824ecb",
+        "fe7dbbb08f59b2e30f3d03903d55c9139d727946",
+        "a369f02027de50b804b9b001140951dc0c2dc9ce",
+        "28bbe24ac31be63fa67f7de25a0871351cb4580c",
+        "82848671317c7a1248ef3b47dda4c387c02d406c",
+        "6d63bcb6c23622c6b39f35be717e2d1307c9fd86",
+        "74e07a0cd6cb9b1cb824d30aa00366e5077cbb54",
+        "d7d4f5e8bb269427b183f87ab0f341876f2461f3",
+        "dad26fd8ff1ebe174dfff96e750fd6b8cf1176cf",
+        "7aeb90f3a16a3c89b4f22558be259f015875667a",
+        "93ca71eb4a15560a073a7782f466c142773adc61",
+        "9ca9d48dc0d79916beadeb105b7ea176455e76a2",
+        "bb1c58cf766bff843ebb2ad11bf4b4b9fb8609cf",
+        "00fc66ef7ab03117e1bf27a10f92b78971297f3a",
+        "9a98f4548b4fc0d44241957ce254d37473e85f04",
+        "4a1fb7a94c317b9157c14f46120b934d08a1ce73",
+        "2423efd60a5cdb2ab7778bf5194dccce80eed90a",
+        "9e13f7d0e203697c259d7a1f723fa007a0a617df",
+        "dc68ebf70c3f6d8eefb04b50b187d0f7c3316119",
         "7c97c297793ce4711679491d34693a5719a79ebe",
         "8486bc154719d87c0a67eae950d8b8e508aa24f5",
         "6d2235d8e1eaed9b741ec9b0312dc4f8f840563d",
@@ -15,6 +72,7 @@
         "d2518ace220403b6236a4c28b5b13bb38b6360d0",
         "dd16df6664bf4de0f21c7e98e1af8730dd6b56d2",
         "e4e72a578a47c7316ebbe63da2b4be657be9459e",
+        "964a323c9bf8f2f42d92243a848423e21a2da9cd",
         "817e151db70670f3ebb29b68cc95d0e263bc44de",
         "2346973662893c222b53c2b5a46299a09d361a05",
         "1e8e1bf510e646b1b8311b7f5e5bb446393265fc",
@@ -367,6 +425,7 @@
         "2aca7ab26bad0d7b7fd84b088ab3bd6e05f4b1ba",
         "8ec6b59a816c6cef444ddd95c619b3c788778177",
         "77292f40baaa8ab40e3ab9722c3786a1f431ff57",
+        "853ab4a0f12cf2a2fda2b4402c9006abc150a1d1",
         "f9735d64d79652a8d835cf5c2f12e9ff49ef4f2d",
         "fe4d9c7a66107517e362251b88384198d52defcb",
         "6494364b87908286f72e0359919e3ba0b3840505",
@@ -1020,6 +1079,7 @@
         "3f8616156eaa61f24e2e8eb64fbe325fd9b07c0d",
         "d952ac856d0ea5b0d94ed30cf6f5b4fd6f8e37c3",
         "1ee7382db2d42e8025238ce69d9b356a2af282cd",
+        "00e90a203fc5de4ded4bd4916c34af64be6c0664",
         "659c43dd5d78c31c0251b10584ced21a9892538c",
         "c74f668045eb3a32caa4ba7e497df5d74a048822",
         "5a309efb18dc83ff75daca26bc2728ac8f71aa42",
@@ -1033,6 +1093,7 @@
         "fd5dcff8bb8dd1a8aa0287bbad421a3a75ab81f5",
         "990088895f3856a05a93195c57267886828753e8",
         "8118c034a5f4086717d17ddcba44a3e5906db3b5",
+        "9eb7f44c0849706cc600801761882c2678f9fea3",
         "47d87701fafdfd5fa7a5683cf8f2e429993849eb",
         "428098a71128e85095975233770650b13095c010",
         "da4a65a3653b4cede92bc893dded22130fdafdb9",
@@ -7848,16 +7909,207 @@
             "c449246e06a061bcae4bac34e38cd646912b4b01",
             "7aa6e80b2bb872b04ab02363a7da4e0d8f674424",
             "763714e7e41e0bab2d1d919572133c53bd4a7c72"
+        ],
+        "rc2": [
+            "5ba7e0ac415f3c73859c42241a0c4c174f7d29a1",
+            "56356289f0755af23d5e81a82df73a5965d9059e",
+            "52535d7ab25322f0c8e19d59c4f39913ea9f297c",
+            "a1b9a7dedf14d67d0d9fc4f517681553ddebb721",
+            "676e1dc1aef8b9c73e22eb7d81ae4b51a752b6d2",
+            "08fcfc8874506f1c9c29cde59ff140525d0dda18",
+            "1ef1e96c4757619fe0bd85559395fe466d6dc700",
+            "993ee88412af286bc720cf767d2f59ab647a4861",
+            "50e9a85fcbf84902b7c18766455a3f753be7be47",
+            "9d491e758002c48e3713882146085f074989fce4",
+            "8fb249ba4eb735ee5058c87df21a8a4ea65caa20",
+            "07032a77a4d4503e02fe9570c506b94ec2b0a362",
+            "b2bba19e91cfd284c2b207fd7327974f73502fb5",
+            "a98fd89c1d46bc47857fbf81b1c8a4a4ccd03e28",
+            "bf0795b7ab3a440cf1f85979ea5fcff322da94bf",
+            "053630ff6a3c0216c043f4387f6a51d4fce0922d",
+            "5f91ec81729b6b0ffadf42d58040270f09dc7a01",
+            "b9db20c98c17eb03bdc9bcf58b8e70d7f5691c01",
+            "8bcb7986fa6b08727bac7d1db32920af445bf508",
+            "9212719be68b2907edb1bffdcb2d81bc33ce5ff3",
+            "e6de95ff77b681b13b4e968e52dfdf55756c425c",
+            "d20f09a7b4aeaf89dc47f85c1076cc6a08bdf4db",
+            "de1183eb096b38789d9d0c723aa9fa53ed3414f7",
+            "50c856279c5818b707f7804d208d2ad7bede40c9",
+            "40be60ed71f431c4907e4e3f82607fd2d62f4387",
+            "01eb590e7fdc434ae2d00610d811372fc96815a0",
+            "8b027cc06d1b63220c145d1310781241fdb540bb",
+            "4c758321813c1c4a3d187c0c10ab6efa85623aac",
+            "71e588df8d79d1fb29fc8ad535f854f3b8defb63",
+            "277de86547d2db2477cf1c3bc4135c801bb064d0",
+            "0dcd8092104067b5764957938f03359932900efd",
+            "1a6d9a955997feff5f0a0b6e10794449dd063424",
+            "191b16dd3ed47f57f65e480d0c457e04127e5a0a",
+            "eb2c947eea47618c9b14f0fbfa6bd8e3524faca5",
+            "9df81242e8b3c21f7369562bf0c5d0294ff54858",
+            "ff14ff99cbdffa96ec1db33a8dfa4bfad6ce56ac",
+            "479151c185f1a4788df8ff3d89150cfab2619f8e",
+            "487f0b26079c01a207d70a382b7467e92b7644f0",
+            "55b39bd5f2ea06462abb4025a1f35d30e5824ecb",
+            "fe7dbbb08f59b2e30f3d03903d55c9139d727946",
+            "a369f02027de50b804b9b001140951dc0c2dc9ce",
+            "28bbe24ac31be63fa67f7de25a0871351cb4580c",
+            "82848671317c7a1248ef3b47dda4c387c02d406c",
+            "6d63bcb6c23622c6b39f35be717e2d1307c9fd86",
+            "74e07a0cd6cb9b1cb824d30aa00366e5077cbb54",
+            "d7d4f5e8bb269427b183f87ab0f341876f2461f3",
+            "dad26fd8ff1ebe174dfff96e750fd6b8cf1176cf",
+            "7aeb90f3a16a3c89b4f22558be259f015875667a",
+            "93ca71eb4a15560a073a7782f466c142773adc61",
+            "9ca9d48dc0d79916beadeb105b7ea176455e76a2",
+            "bb1c58cf766bff843ebb2ad11bf4b4b9fb8609cf",
+            "00fc66ef7ab03117e1bf27a10f92b78971297f3a",
+            "9a98f4548b4fc0d44241957ce254d37473e85f04",
+            "4a1fb7a94c317b9157c14f46120b934d08a1ce73",
+            "2423efd60a5cdb2ab7778bf5194dccce80eed90a",
+            "9e13f7d0e203697c259d7a1f723fa007a0a617df",
+            "dc68ebf70c3f6d8eefb04b50b187d0f7c3316119",
+            "964a323c9bf8f2f42d92243a848423e21a2da9cd",
+            "853ab4a0f12cf2a2fda2b4402c9006abc150a1d1",
+            "00e90a203fc5de4ded4bd4916c34af64be6c0664",
+            "9eb7f44c0849706cc600801761882c2678f9fea3"
         ]
     },
     "authors": {
+        "MDQ6VXNlcjIyMjMxNzI=": {
+            "id": "MDQ6VXNlcjIyMjMxNzI=",
+            "user": "KoBeWi",
+            "avatar": "https://avatars.githubusercontent.com/u/2223172?u=fc85633b469acb6e7baef4dba5171f19a2a4ff85&v=4",
+            "url": "https://github.com/KoBeWi",
+            "pull_count": 163,
+            "commit_count": 172
+        },
+        "MDQ6VXNlcjE4MDAzMg==": {
+            "id": "MDQ6VXNlcjE4MDAzMg==",
+            "user": "Calinou",
+            "avatar": "https://avatars.githubusercontent.com/u/180032?u=68d23e7ee9cdf810da125e8510b72f845b9dccc8&v=4",
+            "url": "https://github.com/Calinou",
+            "pull_count": 60,
+            "commit_count": 65
+        },
+        "U_kgDOCouzNQ": {
+            "id": "U_kgDOCouzNQ",
+            "user": "syntaxerror247",
+            "avatar": "https://avatars.githubusercontent.com/u/176927541?u=25817fe797fcc7a812ba9d7f58f593f5a003abbb&v=4",
+            "url": "https://github.com/syntaxerror247",
+            "pull_count": 37,
+            "commit_count": 39
+        },
+        "MDQ6VXNlcjMwNzM5MjM5": {
+            "id": "MDQ6VXNlcjMwNzM5MjM5",
+            "user": "YeldhamDev",
+            "avatar": "https://avatars.githubusercontent.com/u/30739239?u=ccfc0c8ff4c980eb77e097aa72e9ad04749294a9&v=4",
+            "url": "https://github.com/YeldhamDev",
+            "pull_count": 123,
+            "commit_count": 126
+        },
+        "MDQ6VXNlcjE5MTU2MQ==": {
+            "id": "MDQ6VXNlcjE5MTU2MQ==",
+            "user": "dsnopek",
+            "avatar": "https://avatars.githubusercontent.com/u/191561?v=4",
+            "url": "https://github.com/dsnopek",
+            "pull_count": 22,
+            "commit_count": 23
+        },
+        "MDQ6VXNlcjM5MDMwNTk=": {
+            "id": "MDQ6VXNlcjM5MDMwNTk=",
+            "user": "raulsntos",
+            "avatar": "https://avatars.githubusercontent.com/u/3903059?u=1b0467024f137e562b21748eb6bf12f97dfa5bf6&v=4",
+            "url": "https://github.com/raulsntos",
+            "pull_count": 14,
+            "commit_count": 14
+        },
+        "U_kgDOBe5tvQ": {
+            "id": "U_kgDOBe5tvQ",
+            "user": "HolonProduction",
+            "avatar": "https://avatars.githubusercontent.com/u/99511741?u=b7882c94f408976a2f79e8fe6e1ce27fbd48db74&v=4",
+            "url": "https://github.com/HolonProduction",
+            "pull_count": 74,
+            "commit_count": 78
+        },
+        "MDQ6VXNlcjc2NDU2ODM=": {
+            "id": "MDQ6VXNlcjc2NDU2ODM=",
+            "user": "bruvzg",
+            "avatar": "https://avatars.githubusercontent.com/u/7645683?u=2867ee7fcd920bc19b7d1cbf4b10264b9bbc9326&v=4",
+            "url": "https://github.com/bruvzg",
+            "pull_count": 132,
+            "commit_count": 141
+        },
         "MDQ6VXNlcjE3NDg5Mjky": {
             "id": "MDQ6VXNlcjE3NDg5Mjky",
             "user": "Repiteo",
             "avatar": "https://avatars.githubusercontent.com/u/17489292?u=34072b401722100a7c0c0d61e37b376cf22b4545&v=4",
             "url": "https://github.com/Repiteo",
-            "pull_count": 54,
-            "commit_count": 60
+            "pull_count": 55,
+            "commit_count": 61
+        },
+        "MDQ6VXNlcjY4MDkwMzc=": {
+            "id": "MDQ6VXNlcjY4MDkwMzc=",
+            "user": "XenuIsWatching",
+            "avatar": "https://avatars.githubusercontent.com/u/6809037?v=4",
+            "url": "https://github.com/XenuIsWatching",
+            "pull_count": 1,
+            "commit_count": 2
+        },
+        "MDQ6VXNlcjY3OTEwMA==": {
+            "id": "MDQ6VXNlcjY3OTEwMA==",
+            "user": "LalitMaganti",
+            "avatar": "https://avatars.githubusercontent.com/u/679100?u=f814766ea7c0f8dd5275094941f872f14ee9484d&v=4",
+            "url": "https://github.com/LalitMaganti",
+            "pull_count": 1,
+            "commit_count": 1
+        },
+        "U_kgDOCiYyuA": {
+            "id": "U_kgDOCiYyuA",
+            "user": "Prawnya",
+            "avatar": "https://avatars.githubusercontent.com/u/170275512?v=4",
+            "url": "https://github.com/Prawnya",
+            "pull_count": 7,
+            "commit_count": 7
+        },
+        "MDQ6VXNlcjYwMjA3ODE2": {
+            "id": "MDQ6VXNlcjYwMjA3ODE2",
+            "user": "Synzorasize",
+            "avatar": "https://avatars.githubusercontent.com/u/60207816?v=4",
+            "url": "https://github.com/Synzorasize",
+            "pull_count": 12,
+            "commit_count": 12
+        },
+        "U_kgDOCwVuSA": {
+            "id": "U_kgDOCwVuSA",
+            "user": "iNotSoCrisp",
+            "avatar": "https://avatars.githubusercontent.com/u/184905288?u=83c3e402caf01522266b7894e6f3958b2c4e287a&v=4",
+            "url": "https://github.com/iNotSoCrisp",
+            "pull_count": 1,
+            "commit_count": 1
+        },
+        "MDQ6VXNlcjI5MTA1MQ==": {
+            "id": "MDQ6VXNlcjI5MTA1MQ==",
+            "user": "leandro-benedet-garcia",
+            "avatar": "https://avatars.githubusercontent.com/u/291051?u=c4b8564f7001543783566b2cadda5e30e9b8c44f&v=4",
+            "url": "https://github.com/leandro-benedet-garcia",
+            "pull_count": 12,
+            "commit_count": 12
+        },
+        "MDQ6VXNlcjE3NzYwNDQ=": {
+            "id": "MDQ6VXNlcjE3NzYwNDQ=",
+            "user": "MarianoGnu",
+            "avatar": "https://avatars.githubusercontent.com/u/1776044?u=a4c48457845ad8e3e6c882efee5759a0a4da3033&v=4",
+            "url": "https://github.com/MarianoGnu",
+            "pull_count": 5,
+            "commit_count": 5
+        },
+        "MDQ6VXNlcjUyODUy": {
+            "id": "MDQ6VXNlcjUyODUy",
+            "user": "stuartcarnie",
+            "avatar": "https://avatars.githubusercontent.com/u/52852?v=4",
+            "url": "https://github.com/stuartcarnie",
+            "pull_count": 28,
+            "commit_count": 30
         },
         "U_kgDOC1emOQ": {
             "id": "U_kgDOC1emOQ",
@@ -7866,14 +8118,6 @@
             "url": "https://github.com/NoNormalDev",
             "pull_count": 33,
             "commit_count": 34
-        },
-        "MDQ6VXNlcjIyMjMxNzI=": {
-            "id": "MDQ6VXNlcjIyMjMxNzI=",
-            "user": "KoBeWi",
-            "avatar": "https://avatars.githubusercontent.com/u/2223172?u=fc85633b469acb6e7baef4dba5171f19a2a4ff85&v=4",
-            "url": "https://github.com/KoBeWi",
-            "pull_count": 159,
-            "commit_count": 164
         },
         "MDQ6VXNlcjYxNzE3MzQy": {
             "id": "MDQ6VXNlcjYxNzE3MzQy",
@@ -7891,14 +8135,6 @@
             "pull_count": 1,
             "commit_count": 1
         },
-        "MDQ6VXNlcjc2NDU2ODM=": {
-            "id": "MDQ6VXNlcjc2NDU2ODM=",
-            "user": "bruvzg",
-            "avatar": "https://avatars.githubusercontent.com/u/7645683?u=2867ee7fcd920bc19b7d1cbf4b10264b9bbc9326&v=4",
-            "url": "https://github.com/bruvzg",
-            "pull_count": 130,
-            "commit_count": 139
-        },
         "MDQ6VXNlcjM3Mzc4NzQ2": {
             "id": "MDQ6VXNlcjM3Mzc4NzQ2",
             "user": "Chubercik",
@@ -7907,29 +8143,13 @@
             "pull_count": 13,
             "commit_count": 13
         },
-        "U_kgDOCiYyuA": {
-            "id": "U_kgDOCiYyuA",
-            "user": "Prawnya",
-            "avatar": "https://avatars.githubusercontent.com/u/170275512?v=4",
-            "url": "https://github.com/Prawnya",
-            "pull_count": 6,
-            "commit_count": 6
-        },
-        "MDQ6VXNlcjE4MDAzMg==": {
-            "id": "MDQ6VXNlcjE4MDAzMg==",
-            "user": "Calinou",
-            "avatar": "https://avatars.githubusercontent.com/u/180032?u=68d23e7ee9cdf810da125e8510b72f845b9dccc8&v=4",
-            "url": "https://github.com/Calinou",
-            "pull_count": 57,
-            "commit_count": 61
-        },
         "MDQ6VXNlcjc5MTc0NzU=": {
             "id": "MDQ6VXNlcjc5MTc0NzU=",
             "user": "QbieShay",
             "avatar": "https://avatars.githubusercontent.com/u/7917475?u=8060ff50264c5725460375fec406721476a8628e&v=4",
             "url": "https://github.com/QbieShay",
-            "pull_count": 13,
-            "commit_count": 14
+            "pull_count": 14,
+            "commit_count": 15
         },
         "U_kgDOByme0A": {
             "id": "U_kgDOByme0A",
@@ -7946,14 +8166,6 @@
             "url": "https://github.com/ELginas",
             "pull_count": 4,
             "commit_count": 4
-        },
-        "MDQ6VXNlcjI5MTA1MQ==": {
-            "id": "MDQ6VXNlcjI5MTA1MQ==",
-            "user": "leandro-benedet-garcia",
-            "avatar": "https://avatars.githubusercontent.com/u/291051?u=c4b8564f7001543783566b2cadda5e30e9b8c44f&v=4",
-            "url": "https://github.com/leandro-benedet-garcia",
-            "pull_count": 11,
-            "commit_count": 11
         },
         "MDQ6VXNlcjkwNTkxMQ==": {
             "id": "MDQ6VXNlcjkwNTkxMQ==",
@@ -7986,22 +8198,6 @@
             "url": "https://github.com/BrotherShort",
             "pull_count": 11,
             "commit_count": 11
-        },
-        "MDQ6VXNlcjMwNzM5MjM5": {
-            "id": "MDQ6VXNlcjMwNzM5MjM5",
-            "user": "YeldhamDev",
-            "avatar": "https://avatars.githubusercontent.com/u/30739239?u=ccfc0c8ff4c980eb77e097aa72e9ad04749294a9&v=4",
-            "url": "https://github.com/YeldhamDev",
-            "pull_count": 119,
-            "commit_count": 122
-        },
-        "MDQ6VXNlcjUyODUy": {
-            "id": "MDQ6VXNlcjUyODUy",
-            "user": "stuartcarnie",
-            "avatar": "https://avatars.githubusercontent.com/u/52852?v=4",
-            "url": "https://github.com/stuartcarnie",
-            "pull_count": 27,
-            "commit_count": 29
         },
         "MDQ6VXNlcjExNjg1ODI=": {
             "id": "MDQ6VXNlcjExNjg1ODI=",
@@ -8067,14 +8263,6 @@
             "pull_count": 1,
             "commit_count": 1
         },
-        "MDQ6VXNlcjE5MTU2MQ==": {
-            "id": "MDQ6VXNlcjE5MTU2MQ==",
-            "user": "dsnopek",
-            "avatar": "https://avatars.githubusercontent.com/u/191561?v=4",
-            "url": "https://github.com/dsnopek",
-            "pull_count": 21,
-            "commit_count": 22
-        },
         "U_kgDOBiwwHw": {
             "id": "U_kgDOBiwwHw",
             "user": "Minerik007",
@@ -8139,14 +8327,6 @@
             "pull_count": 23,
             "commit_count": 23
         },
-        "MDQ6VXNlcjM5MDMwNTk=": {
-            "id": "MDQ6VXNlcjM5MDMwNTk=",
-            "user": "raulsntos",
-            "avatar": "https://avatars.githubusercontent.com/u/3903059?u=1b0467024f137e562b21748eb6bf12f97dfa5bf6&v=4",
-            "url": "https://github.com/raulsntos",
-            "pull_count": 12,
-            "commit_count": 12
-        },
         "MDQ6VXNlcjgxNTI5NTky": {
             "id": "MDQ6VXNlcjgxNTI5NTky",
             "user": "neclor",
@@ -8162,14 +8342,6 @@
             "url": "https://github.com/gilzoide",
             "pull_count": 1,
             "commit_count": 1
-        },
-        "U_kgDOCouzNQ": {
-            "id": "U_kgDOCouzNQ",
-            "user": "syntaxerror247",
-            "avatar": "https://avatars.githubusercontent.com/u/176927541?u=25817fe797fcc7a812ba9d7f58f593f5a003abbb&v=4",
-            "url": "https://github.com/syntaxerror247",
-            "pull_count": 36,
-            "commit_count": 38
         },
         "MDQ6VXNlcjIzMDgxNjc=": {
             "id": "MDQ6VXNlcjIzMDgxNjc=",
@@ -8210,14 +8382,6 @@
             "url": "https://github.com/Komariarii",
             "pull_count": 4,
             "commit_count": 4
-        },
-        "U_kgDOBe5tvQ": {
-            "id": "U_kgDOBe5tvQ",
-            "user": "HolonProduction",
-            "avatar": "https://avatars.githubusercontent.com/u/99511741?u=b7882c94f408976a2f79e8fe6e1ce27fbd48db74&v=4",
-            "url": "https://github.com/HolonProduction",
-            "pull_count": 73,
-            "commit_count": 77
         },
         "MDQ6VXNlcjY5MTY4OTI5": {
             "id": "MDQ6VXNlcjY5MTY4OTI5",
@@ -8723,14 +8887,6 @@
             "pull_count": 1,
             "commit_count": 1
         },
-        "MDQ6VXNlcjE3NzYwNDQ=": {
-            "id": "MDQ6VXNlcjE3NzYwNDQ=",
-            "user": "MarianoGnu",
-            "avatar": "https://avatars.githubusercontent.com/u/1776044?u=a4c48457845ad8e3e6c882efee5759a0a4da3033&v=4",
-            "url": "https://github.com/MarianoGnu",
-            "pull_count": 4,
-            "commit_count": 4
-        },
         "MDQ6VXNlcjE5NDU0NDk=": {
             "id": "MDQ6VXNlcjE5NDU0NDk=",
             "user": "BastiaanOlij",
@@ -9027,6 +9183,14 @@
             "pull_count": 3,
             "commit_count": 3
         },
+        "MDQ6VXNlcjczNTE2MzM2": {
+            "id": "MDQ6VXNlcjczNTE2MzM2",
+            "user": "ckrb63",
+            "avatar": "https://avatars.githubusercontent.com/u/73516336?u=174688b7e924430d02c827f7602ccf8545c93b98&v=4",
+            "url": "https://github.com/ckrb63",
+            "pull_count": 3,
+            "commit_count": 3
+        },
         "U_kgDOCITXJg": {
             "id": "U_kgDOCITXJg",
             "user": "GameBeastProductions",
@@ -9058,14 +9222,6 @@
             "url": "https://github.com/apples",
             "pull_count": 1,
             "commit_count": 1
-        },
-        "MDQ6VXNlcjczNTE2MzM2": {
-            "id": "MDQ6VXNlcjczNTE2MzM2",
-            "user": "ckrb63",
-            "avatar": "https://avatars.githubusercontent.com/u/73516336?u=174688b7e924430d02c827f7602ccf8545c93b98&v=4",
-            "url": "https://github.com/ckrb63",
-            "pull_count": 2,
-            "commit_count": 2
         },
         "MDQ6VXNlcjUzNzM3MzE3": {
             "id": "MDQ6VXNlcjUzNzM3MzE3",
@@ -9443,14 +9599,6 @@
             "pull_count": 1,
             "commit_count": 1
         },
-        "MDQ6VXNlcjY4MDkwMzc=": {
-            "id": "MDQ6VXNlcjY4MDkwMzc=",
-            "user": "XenuIsWatching",
-            "avatar": "https://avatars.githubusercontent.com/u/6809037?v=4",
-            "url": "https://github.com/XenuIsWatching",
-            "pull_count": 1,
-            "commit_count": 1
-        },
         "U_kgDOBa78UA": {
             "id": "U_kgDOBa78UA",
             "user": "Argyraspides",
@@ -9498,14 +9646,6 @@
             "url": "https://github.com/shaobin1991",
             "pull_count": 4,
             "commit_count": 4
-        },
-        "MDQ6VXNlcjYwMjA3ODE2": {
-            "id": "MDQ6VXNlcjYwMjA3ODE2",
-            "user": "Synzorasize",
-            "avatar": "https://avatars.githubusercontent.com/u/60207816?v=4",
-            "url": "https://github.com/Synzorasize",
-            "pull_count": 11,
-            "commit_count": 11
         },
         "MDQ6VXNlcjY1MDE5NzU=": {
             "id": "MDQ6VXNlcjY1MDE5NzU=",
@@ -10366,7 +10506,7 @@
         "MDQ6VXNlcjI0NTM4MzAx": {
             "id": "MDQ6VXNlcjI0NTM4MzAx",
             "user": "di404",
-            "avatar": "https://avatars.githubusercontent.com/u/24538301?u=b081c69ff42dfc42f09bb2c1a972144597660ebd&v=4",
+            "avatar": "https://avatars.githubusercontent.com/u/24538301?u=35172f9127b0f3400e70727b3087d4bd3ec6e8d3&v=4",
             "url": "https://github.com/di404",
             "pull_count": 1,
             "commit_count": 1
@@ -10510,7 +10650,7 @@
         "U_kgDOBfZdxA": {
             "id": "U_kgDOBfZdxA",
             "user": "mkh-user",
-            "avatar": "https://avatars.githubusercontent.com/u/100031940?u=3b5cbfd75f4130800d3bec7b00d06ecfe5bf7f20&v=4",
+            "avatar": "https://avatars.githubusercontent.com/u/100031940?u=d894034d5d3fbdfdef603f87f5c109ca68931dee&v=4",
             "url": "https://github.com/mkh-user",
             "pull_count": 1,
             "commit_count": 1
@@ -11053,6 +11193,749 @@
         }
     },
     "commits": {
+        "5ba7e0ac415f3c73859c42241a0c4c174f7d29a1": {
+            "hash": "5ba7e0ac415f3c73859c42241a0c4c174f7d29a1",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "GitHub <noreply@github.com>",
+            "summary": "Merge pull request #126075 from KoBeWi/revertie",
+            "body": "Revert \"Fix uninstanced scenes not reloading on reimport\"",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "56356289f0755af23d5e81a82df73a5965d9059e": {
+            "hash": "56356289f0755af23d5e81a82df73a5965d9059e",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Revert \"Fix uninstanced scenes not reloading on reimport\"",
+            "body": "This reverts commit 92e3a06d0bd30f31ba493f2cb8f062b1a8b57db4.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126075
+        },
+        "52535d7ab25322f0c8e19d59c4f39913ea9f297c": {
+            "hash": "52535d7ab25322f0c8e19d59c4f39913ea9f297c",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE4MDAzMg=="
+            ],
+            "author_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "committer_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "summary": "Sync translations with Weblate",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "a1b9a7dedf14d67d0d9fc4f517681553ddebb721": {
+            "hash": "a1b9a7dedf14d67d0d9fc4f517681553ddebb721",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126004 from Calinou/doc-light3d-static-bake-mode",
+            "body": "Clarify the behavior of Light3D static bake mode",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "676e1dc1aef8b9c73e22eb7d81ae4b51a752b6d2": {
+            "hash": "676e1dc1aef8b9c73e22eb7d81ae4b51a752b6d2",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125993 from KoBeWi/untouchable",
+            "body": "Add touch input support to CollisionShape2D editor",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "08fcfc8874506f1c9c29cde59ff140525d0dda18": {
+            "hash": "08fcfc8874506f1c9c29cde59ff140525d0dda18",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126041 from YeldhamDev/game_view_shortcuts_regression_fixes",
+            "body": "Fix regressions with shortcuts in the Game view",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "1ef1e96c4757619fe0bd85559395fe466d6dc700": {
+            "hash": "1ef1e96c4757619fe0bd85559395fe466d6dc700",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126025 from dsnopek/openxr-reset-render-region",
+            "body": "XR: Clear render region when `Viewport.use_xr` is set to `false`",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "993ee88412af286bc720cf767d2f59ab647a4861": {
+            "hash": "993ee88412af286bc720cf767d2f59ab647a4861",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125206 from QbieShay/qbe/fix-trail-stutter",
+            "body": "Fix trail stuttering on instancing in running games",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "50e9a85fcbf84902b7c18766455a3f753be7be47": {
+            "hash": "50e9a85fcbf84902b7c18766455a3f753be7be47",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126018 from YeldhamDev/return_to_me_video_adapter_funcs",
+            "body": "Expose `RenderingServer.get_video_adapter_*` functions even without `RenderingDevice`",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "9d491e758002c48e3713882146085f074989fce4": {
+            "hash": "9d491e758002c48e3713882146085f074989fce4",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126056 from syntaxerror247/no-more-sticky",
+            "body": "Disable sticky tree items by default on Android editor",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "8fb249ba4eb735ee5058c87df21a8a4ea65caa20": {
+            "hash": "8fb249ba4eb735ee5058c87df21a8a4ea65caa20",
+            "is_merge": false,
+            "authored_by": [
+                "U_kgDOCouzNQ"
+            ],
+            "author_raw": "Anish Kumar <mishragames@gmail.com>",
+            "committer_raw": "Anish Kumar <mishragames@gmail.com>",
+            "summary": "Disable sticky tree items by default on Android editor",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126056
+        },
+        "07032a77a4d4503e02fe9570c506b94ec2b0a362": {
+            "hash": "07032a77a4d4503e02fe9570c506b94ec2b0a362",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Add touch input support to CollisionShape2D editor",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125993
+        },
+        "b2bba19e91cfd284c2b207fd7327974f73502fb5": {
+            "hash": "b2bba19e91cfd284c2b207fd7327974f73502fb5",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjMwNzM5MjM5"
+            ],
+            "author_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "committer_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "summary": "Fix regressions with shortcuts in the Game view",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126041
+        },
+        "a98fd89c1d46bc47857fbf81b1c8a4a4ccd03e28": {
+            "hash": "a98fd89c1d46bc47857fbf81b1c8a4a4ccd03e28",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126021 from raulsntos/dotnet/set_fallback",
+            "body": "[.NET] Check `_set` return in fallback path",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "bf0795b7ab3a440cf1f85979ea5fcff322da94bf": {
+            "hash": "bf0795b7ab3a440cf1f85979ea5fcff322da94bf",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125995 from Calinou/doc-color-int-constructor",
+            "body": "Document `Color(int)` constructor in the class reference",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "053630ff6a3c0216c043f4387f6a51d4fce0922d": {
+            "hash": "053630ff6a3c0216c043f4387f6a51d4fce0922d",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE5MTU2MQ=="
+            ],
+            "author_raw": "David Snopek <dsnopek@gmail.com>",
+            "committer_raw": "David Snopek <dsnopek@gmail.com>",
+            "summary": "XR: Clear render region when `Viewport.use_xr` is set to `false`",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126025
+        },
+        "5f91ec81729b6b0ffadf42d58040270f09dc7a01": {
+            "hash": "5f91ec81729b6b0ffadf42d58040270f09dc7a01",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjM5MDMwNTk="
+            ],
+            "author_raw": "Raul Santos <raulsntos@gmail.com>",
+            "committer_raw": "Raul Santos <raulsntos@gmail.com>",
+            "summary": "[.NET] Check `_set` return in fallback path",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126021
+        },
+        "b9db20c98c17eb03bdc9bcf58b8e70d7f5691c01": {
+            "hash": "b9db20c98c17eb03bdc9bcf58b8e70d7f5691c01",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjMwNzM5MjM5"
+            ],
+            "author_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "committer_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "summary": "Expose `RenderingServer.get_video_adapter_*` functions even without `RenderingDevice`",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126018
+        },
+        "8bcb7986fa6b08727bac7d1db32920af445bf508": {
+            "hash": "8bcb7986fa6b08727bac7d1db32920af445bf508",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "GitHub <noreply@github.com>",
+            "summary": "Merge pull request #126014 from KoBeWi/the_ultimate_reversion",
+            "body": "Revert PackedScene metadata support",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "9212719be68b2907edb1bffdcb2d81bc33ce5ff3": {
+            "hash": "9212719be68b2907edb1bffdcb2d81bc33ce5ff3",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Revert \"Add support for metadata in text scenes\"",
+            "body": "This reverts commit 554db51ec895137afd0c48cbe26e939569fcdf5a.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126014
+        },
+        "e6de95ff77b681b13b4e968e52dfdf55756c425c": {
+            "hash": "e6de95ff77b681b13b4e968e52dfdf55756c425c",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Revert \"Fix dereference of null resource after support for metadata in scenes was added\"",
+            "body": "This reverts commit 117f292ed05f0c3fd3c4f6088775398d1c00dd45.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126014
+        },
+        "d20f09a7b4aeaf89dc47f85c1076cc6a08bdf4db": {
+            "hash": "d20f09a7b4aeaf89dc47f85c1076cc6a08bdf4db",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Revert \"Do not parse nodes in embedded scene if `_bundled` is present\"",
+            "body": "This reverts commit 5bea8bd805537e79d6ab0b3bca2c3e6c3efcd126.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126014
+        },
+        "de1183eb096b38789d9d0c723aa9fa53ed3414f7": {
+            "hash": "de1183eb096b38789d9d0c723aa9fa53ed3414f7",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Revert \"Update text format version for saved scenes with metadata or embedded scenes\"",
+            "body": "This reverts commit e1caf1c714f53ee44ee17152aa832ec014d694cc.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126014
+        },
+        "50c856279c5818b707f7804d208d2ad7bede40c9": {
+            "hash": "50c856279c5818b707f7804d208d2ad7bede40c9",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Revert \"Do not parse again nested resources that are already cached.\"",
+            "body": "This reverts commit 9a98f4548b4fc0d44241957ce254d37473e85f04.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126014
+        },
+        "40be60ed71f431c4907e4e3f82607fd2d62f4387": {
+            "hash": "40be60ed71f431c4907e4e3f82607fd2d62f4387",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "GitHub <noreply@github.com>",
+            "summary": "Merge pull request #125855 from raulsntos/dotnet/trampoline-fallback",
+            "body": "[.NET] Avoid calling trampoline methods on legacy classes",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "01eb590e7fdc434ae2d00610d811372fc96815a0": {
+            "hash": "01eb590e7fdc434ae2d00610d811372fc96815a0",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE4MDAzMg=="
+            ],
+            "author_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "committer_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "summary": "Clarify the behavior of Light3D static bake mode",
+            "body": "- Mention `LightmapGI.specular_intensity` in Static bake mode description.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126004
+        },
+        "8b027cc06d1b63220c145d1310781241fdb540bb": {
+            "hash": "8b027cc06d1b63220c145d1310781241fdb540bb",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "GitHub <noreply@github.com>",
+            "summary": "Merge pull request #125986 from HolonProduction/revert-null-aint-nulling",
+            "body": "Core: Revert \"Variant destructor/clear skip zeroing Object*\"",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "4c758321813c1c4a3d187c0c10ab6efa85623aac": {
+            "hash": "4c758321813c1c4a3d187c0c10ab6efa85623aac",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE4MDAzMg=="
+            ],
+            "author_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "committer_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "summary": "Document `Color(int)` constructor in the class reference",
+            "body": "This constructor is not present in the list of constructors\nfor technical reasons, so it's documented in the class description\ninstead.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125995
+        },
+        "71e588df8d79d1fb29fc8ad535f854f3b8defb63": {
+            "hash": "71e588df8d79d1fb29fc8ad535f854f3b8defb63",
+            "is_merge": false,
+            "authored_by": [
+                "U_kgDOBe5tvQ"
+            ],
+            "author_raw": "HolonProduction <holonproduction@gmail.com>",
+            "committer_raw": "HolonProduction <holonproduction@gmail.com>",
+            "summary": "Revert \"Variant destructor/clear skip zeroing Object*\"",
+            "body": "This reverts commit bcbfec6cfc5b90fa0985c6d3a7358e4bc9bb3dbb.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125986
+        },
+        "277de86547d2db2477cf1c3bc4135c801bb064d0": {
+            "hash": "277de86547d2db2477cf1c3bc4135c801bb064d0",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125973 from LalitMaganti/ci-skip-zstandard",
+            "body": "CI: Only install `zstandard` on Python < 3.14",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "0dcd8092104067b5764957938f03359932900efd": {
+            "hash": "0dcd8092104067b5764957938f03359932900efd",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125911 from Prawnya/lineedit-floating-point",
+            "body": "Fix `LineEdit` not drawing the last character in some cases",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "1a6d9a955997feff5f0a0b6e10794449dd063424": {
+            "hash": "1a6d9a955997feff5f0a0b6e10794449dd063424",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125949 from YeldhamDev/game_view_shortcuts_fix",
+            "body": "Only handle remote shortcuts if the Game view is currently selected",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "191b16dd3ed47f57f65e480d0c457e04127e5a0a": {
+            "hash": "191b16dd3ed47f57f65e480d0c457e04127e5a0a",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125958 from bruvzg/r128_overflow",
+            "body": "[R128] Fix uint32_t sum overflow.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "eb2c947eea47618c9b14f0fbfa6bd8e3524faca5": {
+            "hash": "eb2c947eea47618c9b14f0fbfa6bd8e3524faca5",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125918 from bruvzg/mac_fb",
+            "body": "[macOS] Fall back to Metal/Vulkan if other driver failed or missing.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "9df81242e8b3c21f7369562bf0c5d0294ff54858": {
+            "hash": "9df81242e8b3c21f7369562bf0c5d0294ff54858",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjc2NDU2ODM="
+            ],
+            "author_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "committer_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "summary": "[R128] Fix uint32_t sum overflow.",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125958
+        },
+        "ff14ff99cbdffa96ec1db33a8dfa4bfad6ce56ac": {
+            "hash": "ff14ff99cbdffa96ec1db33a8dfa4bfad6ce56ac",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjMwNzM5MjM5"
+            ],
+            "author_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "committer_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "summary": "Only handle remote shortcuts if the Game view is currently selected",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125949
+        },
+        "479151c185f1a4788df8ff3d89150cfab2619f8e": {
+            "hash": "479151c185f1a4788df8ff3d89150cfab2619f8e",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #122430 from Synzorasize/fix_122364",
+            "body": "Make native classes without assigned icons in the \"Inherited By\" or \"Inherits\" sections show their base class's icon in the class reference doc",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "487f0b26079c01a207d70a382b7467e92b7644f0": {
+            "hash": "487f0b26079c01a207d70a382b7467e92b7644f0",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125882 from MarianoGnu/ms/builtin-duplicate-fix",
+            "body": "Prevent inspector from duplicating builtin resources in cases it shouldn't",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "55b39bd5f2ea06462abb4025a1f35d30e5824ecb": {
+            "hash": "55b39bd5f2ea06462abb4025a1f35d30e5824ecb",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125926 from leandro-benedet-garcia/ignore-cached",
+            "body": "[Regression Fix] Do not parse nested resources that are already cached.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "fe7dbbb08f59b2e30f3d03903d55c9139d727946": {
+            "hash": "fe7dbbb08f59b2e30f3d03903d55c9139d727946",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125945 from KoBeWi/cannot_expand",
+            "body": "Fix project manager top buttons collapsing to the left",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "a369f02027de50b804b9b001140951dc0c2dc9ce": {
+            "hash": "a369f02027de50b804b9b001140951dc0c2dc9ce",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125888 from YeldhamDev/handle_scaling_fixes",
+            "body": "Fix issues with the scaling of `CanvasItem` gizmo handles",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "28bbe24ac31be63fa67f7de25a0871351cb4580c": {
+            "hash": "28bbe24ac31be63fa67f7de25a0871351cb4580c",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #124221 from ckrb63/fix-skeleton3d-bone-pose-docs",
+            "body": "Fix Skeleton3D bone pose position coordinate space description",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "82848671317c7a1248ef3b47dda4c387c02d406c": {
+            "hash": "82848671317c7a1248ef3b47dda4c387c02d406c",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125864 from stuartcarnie/metal_fix_shader_baker_binding_model",
+            "body": "Metal: Clear buffer binding caches when a render pipeline switches between argument buffers and direct binding",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "6d63bcb6c23622c6b39f35be717e2d1307c9fd86": {
+            "hash": "6d63bcb6c23622c6b39f35be717e2d1307c9fd86",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #124207 from Calinou/editor-3d-fix-new-scene-camera-position",
+            "body": "Fix 3D editor camera position not being reset in newly created scenes",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "74e07a0cd6cb9b1cb824d30aa00366e5077cbb54": {
+            "hash": "74e07a0cd6cb9b1cb824d30aa00366e5077cbb54",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125936 from iNotSoCrisp/fix/gltfnode-tutorial-link-125907",
+            "body": "Fix broken GLTFNode tutorial link",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "d7d4f5e8bb269427b183f87ab0f341876f2461f3": {
+            "hash": "d7d4f5e8bb269427b183f87ab0f341876f2461f3",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #125951 from Repiteo/core/perfetto-init",
+            "body": "Core: Initialize `PerfettoScriptTracer` variables",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "dad26fd8ff1ebe174dfff96e750fd6b8cf1176cf": {
+            "hash": "dad26fd8ff1ebe174dfff96e750fd6b8cf1176cf",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE3NDg5Mjky",
+                "MDQ6VXNlcjY4MDkwMzc="
+            ],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Core: Initialize `PerfettoScriptTracer` variables",
+            "body": "Co-Authored-By: Ryan McClelland <rymcclel@gmail.com>",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125951
+        },
+        "7aeb90f3a16a3c89b4f22558be259f015875667a": {
+            "hash": "7aeb90f3a16a3c89b4f22558be259f015875667a",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjY3OTEwMA=="
+            ],
+            "author_raw": "Lalit Maganti <lalitmaganti@gmail.com>",
+            "committer_raw": "Lalit Maganti <lalitmaganti@gmail.com>",
+            "summary": "CI: Only install `zstandard` on Python < 3.14",
+            "body": "`compress_buffer_zstd()` uses the standard library `compression.zstd`\nmodule on Python 3.14+, so `zstandard` is not needed there. CI now uses\nPython 3.15, for which `zstandard` 0.25.0 has no wheels, so every job\nbuilt it from source (about 40-85 s per job).",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125973
+        },
+        "93ca71eb4a15560a073a7782f466c142773adc61": {
+            "hash": "93ca71eb4a15560a073a7782f466c142773adc61",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjIyMjMxNzI="
+            ],
+            "author_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "committer_raw": "Tomasz Chabora <kobewi4e@gmail.com>",
+            "summary": "Fix project manager top buttons collapsing to the left",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125945
+        },
+        "9ca9d48dc0d79916beadeb105b7ea176455e76a2": {
+            "hash": "9ca9d48dc0d79916beadeb105b7ea176455e76a2",
+            "is_merge": false,
+            "authored_by": [
+                "U_kgDOCiYyuA"
+            ],
+            "author_raw": "Prawnya <170275512+Prawnya@users.noreply.github.com>",
+            "committer_raw": "Prawnya <170275512+Prawnya@users.noreply.github.com>",
+            "summary": "Fix LineEdit not drawing last character",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125911
+        },
+        "bb1c58cf766bff843ebb2ad11bf4b4b9fb8609cf": {
+            "hash": "bb1c58cf766bff843ebb2ad11bf4b4b9fb8609cf",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjYwMjA3ODE2"
+            ],
+            "author_raw": "Synzorasize <zora.net.great@gmail.com>",
+            "committer_raw": "Synzorasize <zora.net.great@gmail.com>",
+            "summary": "Make native classes without assigned icons in the \"Inherited By\" or \"Inherits\" sections show their base class' icon in the class reference doc",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 122430
+        },
+        "00fc66ef7ab03117e1bf27a10f92b78971297f3a": {
+            "hash": "00fc66ef7ab03117e1bf27a10f92b78971297f3a",
+            "is_merge": false,
+            "authored_by": [
+                "U_kgDOCwVuSA"
+            ],
+            "author_raw": "iNotSoCrisp <shubh4arya@gmail.com>",
+            "committer_raw": "iNotSoCrisp <shubh4arya@gmail.com>",
+            "summary": "Fix broken GLTFNode tutorial link",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125936
+        },
+        "9a98f4548b4fc0d44241957ce254d37473e85f04": {
+            "hash": "9a98f4548b4fc0d44241957ce254d37473e85f04",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjI5MTA1MQ=="
+            ],
+            "author_raw": "Leandro (cerberus1746) Benedet Garcia <cerberus1746@gmail.com>",
+            "committer_raw": "Leandro (cerberus1746) Benedet Garcia <cerberus1746@gmail.com>",
+            "summary": "Do not parse again nested resources that are already cached.",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125926
+        },
+        "4a1fb7a94c317b9157c14f46120b934d08a1ce73": {
+            "hash": "4a1fb7a94c317b9157c14f46120b934d08a1ce73",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE3NzYwNDQ="
+            ],
+            "author_raw": "Mariano Javier Suligoy <marianognu.easyrpg@gmail.com>",
+            "committer_raw": "Mariano Javier Suligoy <marianognu.easyrpg@gmail.com>",
+            "summary": "Prevent inspector from duplicating builtin resources in cases it shouldn't",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125882
+        },
+        "2423efd60a5cdb2ab7778bf5194dccce80eed90a": {
+            "hash": "2423efd60a5cdb2ab7778bf5194dccce80eed90a",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjc2NDU2ODM="
+            ],
+            "author_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "committer_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "summary": "[macOS] Fall back to Metal/Vulkan if other driver failed or missing.",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125918
+        },
+        "9e13f7d0e203697c259d7a1f723fa007a0a617df": {
+            "hash": "9e13f7d0e203697c259d7a1f723fa007a0a617df",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjMwNzM5MjM5"
+            ],
+            "author_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "committer_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "summary": "Fix issues with the scaling of `CanvasItem` gizmo handles",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125888
+        },
+        "dc68ebf70c3f6d8eefb04b50b187d0f7c3316119": {
+            "hash": "dc68ebf70c3f6d8eefb04b50b187d0f7c3316119",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjUyODUy"
+            ],
+            "author_raw": "Stuart Carnie <stuart.carnie@gmail.com>",
+            "committer_raw": "Stuart Carnie <stuart.carnie@gmail.com>",
+            "summary": "Metal: Clear buffer binding caches when switching direct to arg buffers",
+            "body": "Was able to replicate and verify this fixed the issue.\n\nCloses #124088",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125864
+        },
         "7c97c297793ce4711679491d34693a5719a79ebe": {
             "hash": "7c97c297793ce4711679491d34693a5719a79ebe",
             "is_merge": false,
@@ -11222,6 +12105,20 @@
             "is_cherrypick": false,
             "cherrypick_hash": "",
             "pull": ""
+        },
+        "964a323c9bf8f2f42d92243a848423e21a2da9cd": {
+            "hash": "964a323c9bf8f2f42d92243a848423e21a2da9cd",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjM5MDMwNTk="
+            ],
+            "author_raw": "Raul Santos <raulsntos@gmail.com>",
+            "committer_raw": "Raul Santos <raulsntos@gmail.com>",
+            "summary": "[.NET] Avoid calling trampoline methods on legacy classes",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125855
         },
         "817e151db70670f3ebb29b68cc95d0e263bc44de": {
             "hash": "817e151db70670f3ebb29b68cc95d0e263bc44de",
@@ -15781,6 +16678,20 @@
             "is_cherrypick": false,
             "cherrypick_hash": "",
             "pull": 112522
+        },
+        "853ab4a0f12cf2a2fda2b4402c9006abc150a1d1": {
+            "hash": "853ab4a0f12cf2a2fda2b4402c9006abc150a1d1",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjc5MTc0NzU="
+            ],
+            "author_raw": "Ilaria Cislaghi <cislaghi.ilaria@gmail.com>",
+            "committer_raw": "Ilaria Cislaghi <cislaghi.ilaria@gmail.com>",
+            "summary": "Fix trail stuttering on instancing in running games",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 125206
         },
         "f9735d64d79652a8d835cf5c2f12e9ff49ef4f2d": {
             "hash": "f9735d64d79652a8d835cf5c2f12e9ff49ef4f2d",
@@ -24268,6 +25179,20 @@
             "cherrypick_hash": "",
             "pull": 124222
         },
+        "00e90a203fc5de4ded4bd4916c34af64be6c0664": {
+            "hash": "00e90a203fc5de4ded4bd4916c34af64be6c0664",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjczNTE2MzM2"
+            ],
+            "author_raw": "cksrb63 <cksr1@naver.com>",
+            "committer_raw": "cksrb63 <cksr1@naver.com>",
+            "summary": "Fix Skeleton3D bone pose position coordinate space description",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 124221
+        },
         "659c43dd5d78c31c0251b10584ced21a9892538c": {
             "hash": "659c43dd5d78c31c0251b10584ced21a9892538c",
             "is_merge": false,
@@ -24429,6 +25354,20 @@
             "is_cherrypick": false,
             "cherrypick_hash": "",
             "pull": ""
+        },
+        "9eb7f44c0849706cc600801761882c2678f9fea3": {
+            "hash": "9eb7f44c0849706cc600801761882c2678f9fea3",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE4MDAzMg=="
+            ],
+            "author_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "committer_raw": "Hugo Locurcio <hugo.locurcio@hugo.pro>",
+            "summary": "Fix 3D editor camera position not being reset in newly created scenes",
+            "body": "The bug is due to uninitialized variables, which is why it didn't\nalways manifest depending on the value of the SCons `optimize` option.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 124207
         },
         "47d87701fafdfd5fa7a5683cf8f2e429993849eb": {
             "hash": "47d87701fafdfd5fa7a5683cf8f2e429993849eb",
@@ -81118,12 +82057,12 @@
             "url": "https://github.com/godotengine/godot/pull/120971",
             "diff_url": "https://github.com/godotengine/godot/pull/120971.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120971.patch",
-            "title": "GDScript: remove temporary when calling void function or uncaptured return value",
+            "title": "GDScript: Remove temporary when calling void function or uncaptured return value",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjEyMjYyNTM5",
             "created_at": "2026-07-05T14:57:32Z",
-            "updated_at": "2026-07-22T01:26:49Z",
+            "updated_at": "2026-12-01T00:06:37Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -87558,7 +88497,7 @@
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjE2ODc5MTg=",
             "created_at": "2026-07-20T18:28:54Z",
-            "updated_at": "2026-08-12T00:40:27Z",
+            "updated_at": "2026-12-02T22:51:41Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -87927,7 +88866,7 @@
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjY2MTg0MDUw",
             "created_at": "2026-07-22T02:33:42Z",
-            "updated_at": "2026-09-18T16:19:18Z",
+            "updated_at": "2026-11-28T16:11:17Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -91063,12 +92002,12 @@
             "url": "https://github.com/godotengine/godot/pull/121920",
             "diff_url": "https://github.com/godotengine/godot/pull/121920.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121920.patch",
-            "title": "Add support for metadata in text scenes",
+            "title": "Add support for metadata in text scenes (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjI5MTA1MQ==",
             "created_at": "2026-07-30T06:12:15Z",
-            "updated_at": "2026-09-06T15:07:16Z",
+            "updated_at": "2026-12-02T13:58:33Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -95662,6 +96601,40 @@
             ],
             "commits": [
                 "54a41916d209c14547b9e4e1466756d2d1875918"
+            ]
+        },
+        "122430": {
+            "id": "PR_kwDOAO6SJc7_V2xw",
+            "public_id": 122430,
+            "url": "https://github.com/godotengine/godot/pull/122430",
+            "diff_url": "https://github.com/godotengine/godot/pull/122430.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/122430.patch",
+            "title": "Make native classes without assigned icons in the \"Inherited By\" or \"Inherits\" sections show their base class's icon in the class reference doc",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjYwMjA3ODE2",
+            "created_at": "2026-08-14T23:54:31Z",
+            "updated_at": "2026-12-01T07:45:46Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg3MzM=",
+                    "name": "usability",
+                    "color": "#447744"
+                }
+            ],
+            "commits": [
+                "bb1c58cf766bff843ebb2ad11bf4b4b9fb8609cf"
             ]
         },
         "122441": {
@@ -102841,12 +103814,12 @@
             "url": "https://github.com/godotengine/godot/pull/123163",
             "diff_url": "https://github.com/godotengine/godot/pull/123163.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/123163.patch",
-            "title": " Have the editor maintain scene resource information (scene type, properties, metadata, etc) on scene save.",
+            "title": "Have the editor maintain scene resource information (scene type, properties, metadata, etc) on scene save.",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjI5MTA1MQ==",
             "created_at": "2026-09-04T01:14:27Z",
-            "updated_at": "2026-09-08T13:51:57Z",
+            "updated_at": "2026-12-01T19:01:12Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -112442,6 +113415,40 @@
                 "47d87701fafdfd5fa7a5683cf8f2e429993849eb"
             ]
         },
+        "124207": {
+            "id": "PR_kwDOAO6SJc8AAAABG0N_HA",
+            "public_id": 124207,
+            "url": "https://github.com/godotengine/godot/pull/124207",
+            "diff_url": "https://github.com/godotengine/godot/pull/124207.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/124207.patch",
+            "title": "Fix 3D editor camera position not being reset in newly created scenes",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE4MDAzMg==",
+            "created_at": "2026-10-06T00:15:16Z",
+            "updated_at": "2026-11-30T14:49:56Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNjY2NzA4Mjg5",
+                    "name": "topic:3d",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9eb7f44c0849706cc600801761882c2678f9fea3"
+            ]
+        },
         "124212": {
             "id": "PR_kwDOAO6SJc8AAAABG2N2Xg",
             "public_id": 124212,
@@ -112474,6 +113481,35 @@
             ],
             "commits": [
                 "5a309efb18dc83ff75daca26bc2728ac8f71aa42"
+            ]
+        },
+        "124221": {
+            "id": "PR_kwDOAO6SJc8AAAABG7HbJw",
+            "public_id": 124221,
+            "url": "https://github.com/godotengine/godot/pull/124221",
+            "diff_url": "https://github.com/godotengine/godot/pull/124221.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/124221.patch",
+            "title": "Fix Skeleton3D bone pose position coordinate space description",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjczNTE2MzM2",
+            "created_at": "2026-10-06T13:43:36Z",
+            "updated_at": "2026-11-30T14:49:57Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg4Mzk=",
+                    "name": "documentation",
+                    "color": "#ffddff"
+                }
+            ],
+            "commits": [
+                "00e90a203fc5de4ded4bd4916c34af64be6c0664"
             ]
         },
         "124222": {
@@ -115013,7 +116049,7 @@
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjUyODUy",
             "created_at": "2026-10-13T20:53:44Z",
-            "updated_at": "2026-11-09T17:19:06Z",
+            "updated_at": "2026-11-29T22:59:48Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -118476,7 +119512,7 @@
             "is_draft": false,
             "authored_by": "U_kgDOD-USvQ",
             "created_at": "2026-10-21T19:34:01Z",
-            "updated_at": "2026-10-22T12:13:27Z",
+            "updated_at": "2026-11-30T21:35:11Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -121117,12 +122153,12 @@
             "url": "https://github.com/godotengine/godot/pull/125038",
             "diff_url": "https://github.com/godotengine/godot/pull/125038.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125038.patch",
-            "title": "Fix null dereference after support for metadata in scenes was added",
+            "title": "Fix null dereference after support for metadata in scenes was added (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjY5MTY4OTI5",
             "created_at": "2026-11-01T09:28:25Z",
-            "updated_at": "2026-11-02T15:05:08Z",
+            "updated_at": "2026-12-02T13:58:26Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -122592,6 +123628,35 @@
                 "fe4d9c7a66107517e362251b88384198d52defcb"
             ]
         },
+        "125206": {
+            "id": "PR_kwDOAO6SJc8AAAABNVj62A",
+            "public_id": 125206,
+            "url": "https://github.com/godotengine/godot/pull/125206",
+            "diff_url": "https://github.com/godotengine/godot/pull/125206.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125206.patch",
+            "title": "Fix trail stuttering on instancing in running games",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjc5MTc0NzU=",
+            "created_at": "2026-11-06T15:12:34Z",
+            "updated_at": "2026-12-03T15:11:33Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNjY2NzA4Mjg5",
+                    "name": "topic:3d",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "853ab4a0f12cf2a2fda2b4402c9006abc150a1d1"
+            ]
+        },
         "125207": {
             "id": "PR_kwDOAO6SJc8AAAABNVujhA",
             "public_id": 125207,
@@ -123853,12 +124918,12 @@
             "url": "https://github.com/godotengine/godot/pull/125336",
             "diff_url": "https://github.com/godotengine/godot/pull/125336.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125336.patch",
-            "title": "Do not parse nodes in embedded scene if `_bundled` is present",
+            "title": "Do not parse nodes in embedded scene if `_bundled` is present (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjI5MTA1MQ==",
             "created_at": "2026-11-11T01:17:52Z",
-            "updated_at": "2026-11-23T15:17:29Z",
+            "updated_at": "2026-12-02T13:58:18Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -123965,12 +125030,12 @@
             "url": "https://github.com/godotengine/godot/pull/125351",
             "diff_url": "https://github.com/godotengine/godot/pull/125351.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125351.patch",
-            "title": "Update text format version for saved scenes with metadata or embedded scenes",
+            "title": "Update text format version for saved scenes with metadata or embedded scenes (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjY5MTY4OTI5",
             "created_at": "2026-11-11T11:29:58Z",
-            "updated_at": "2026-11-17T15:35:52Z",
+            "updated_at": "2026-12-02T13:58:09Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -124951,12 +126016,12 @@
             "url": "https://github.com/godotengine/godot/pull/125467",
             "diff_url": "https://github.com/godotengine/godot/pull/125467.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125467.patch",
-            "title": "Fix uninstanced scenes not reloading on reimport",
+            "title": "Fix uninstanced scenes not reloading on reimport (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOCrcazg",
             "created_at": "2026-11-14T02:55:03Z",
-            "updated_at": "2026-11-23T15:17:33Z",
+            "updated_at": "2026-12-04T01:10:15Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -126004,7 +127069,7 @@
             "is_draft": false,
             "authored_by": "U_kgDOCiYyuA",
             "created_at": "2026-11-18T00:38:31Z",
-            "updated_at": "2026-11-20T14:36:20Z",
+            "updated_at": "2026-12-04T11:23:09Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -126947,7 +128012,7 @@
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
             "created_at": "2026-11-24T09:50:23Z",
-            "updated_at": "2026-11-25T14:54:59Z",
+            "updated_at": "2026-11-29T06:56:31Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -127161,7 +128226,7 @@
             "is_draft": false,
             "authored_by": "U_kgDOCiYyuA",
             "created_at": "2026-11-25T19:44:58Z",
-            "updated_at": "2026-11-26T23:51:12Z",
+            "updated_at": "2026-11-28T00:09:32Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -127318,6 +128383,841 @@
             ],
             "commits": [
                 "1e8e1bf510e646b1b8311b7f5e5bb446393265fc"
+            ]
+        },
+        "125855": {
+            "id": "PR_kwDOAO6SJc8AAAABSNrJSQ",
+            "public_id": 125855,
+            "url": "https://github.com/godotengine/godot/pull/125855",
+            "diff_url": "https://github.com/godotengine/godot/pull/125855.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125855.patch",
+            "title": "[.NET] Avoid calling trampoline methods on legacy classes",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjM5MDMwNTk=",
+            "created_at": "2026-11-26T21:18:02Z",
+            "updated_at": "2026-12-02T01:44:27Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWw3MDkyNjk3NzU=",
+                    "name": "topic:dotnet",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "964a323c9bf8f2f42d92243a848423e21a2da9cd"
+            ]
+        },
+        "125864": {
+            "id": "PR_kwDOAO6SJc8AAAABSQvXSA",
+            "public_id": 125864,
+            "url": "https://github.com/godotengine/godot/pull/125864",
+            "diff_url": "https://github.com/godotengine/godot/pull/125864.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125864.patch",
+            "title": "Metal: Clear buffer binding caches when a render pipeline switches between argument buffers and direct binding",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjUyODUy",
+            "created_at": "2026-11-27T03:06:50Z",
+            "updated_at": "2026-11-30T14:49:56Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc1MTk=",
+                    "name": "platform:ios",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc3ODA=",
+                    "name": "platform:macos",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "LA_kwDOAO6SJc8AAAACOSHDbA",
+                    "name": "platform:visionos",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgxMTE=",
+                    "name": "topic:rendering",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "dc68ebf70c3f6d8eefb04b50b187d0f7c3316119"
+            ]
+        },
+        "125882": {
+            "id": "PR_kwDOAO6SJc8AAAABSZEFeg",
+            "public_id": 125882,
+            "url": "https://github.com/godotengine/godot/pull/125882",
+            "diff_url": "https://github.com/godotengine/godot/pull/125882.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125882.patch",
+            "title": "Prevent inspector from duplicating builtin resources in cases it shouldn't",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE3NzYwNDQ=",
+            "created_at": "2026-11-27T15:33:44Z",
+            "updated_at": "2026-11-30T14:50:02Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "4a1fb7a94c317b9157c14f46120b934d08a1ce73"
+            ]
+        },
+        "125888": {
+            "id": "PR_kwDOAO6SJc8AAAABSa27LQ",
+            "public_id": 125888,
+            "url": "https://github.com/godotengine/godot/pull/125888",
+            "diff_url": "https://github.com/godotengine/godot/pull/125888.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125888.patch",
+            "title": "Fix issues with the scaling of `CanvasItem` gizmo handles",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
+            "created_at": "2026-11-27T18:04:02Z",
+            "updated_at": "2026-11-30T15:02:13Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNjY2NzA4MDU5",
+                    "name": "topic:2d",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9e13f7d0e203697c259d7a1f723fa007a0a617df"
+            ]
+        },
+        "125911": {
+            "id": "PR_kwDOAO6SJc8AAAABSpVqiA",
+            "public_id": 125911,
+            "url": "https://github.com/godotengine/godot/pull/125911",
+            "diff_url": "https://github.com/godotengine/godot/pull/125911.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125911.patch",
+            "title": "Fix `LineEdit` not drawing the last character in some cases",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "U_kgDOCiYyuA",
+            "created_at": "2026-11-29T01:03:56Z",
+            "updated_at": "2026-12-01T12:19:26Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxNzMyNzIwNzc5",
+                    "name": "topic:gui",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9ca9d48dc0d79916beadeb105b7ea176455e76a2"
+            ]
+        },
+        "125918": {
+            "id": "PR_kwDOAO6SJc8AAAABSr3GDQ",
+            "public_id": 125918,
+            "url": "https://github.com/godotengine/godot/pull/125918",
+            "diff_url": "https://github.com/godotengine/godot/pull/125918.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125918.patch",
+            "title": "[macOS] Fall back to Metal/Vulkan if other driver failed or missing.",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
+            "created_at": "2026-11-29T08:13:40Z",
+            "updated_at": "2026-12-01T04:42:37Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzI3MzE4Mjcx",
+                    "name": "crash",
+                    "color": "#885544"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc3ODA=",
+                    "name": "platform:macos",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyNTU=",
+                    "name": "topic:platforms",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "2423efd60a5cdb2ab7778bf5194dccce80eed90a"
+            ]
+        },
+        "125926": {
+            "id": "PR_kwDOAO6SJc8AAAABSvzgDA",
+            "public_id": 125926,
+            "url": "https://github.com/godotengine/godot/pull/125926",
+            "diff_url": "https://github.com/godotengine/godot/pull/125926.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125926.patch",
+            "title": "[Regression Fix] Do not parse nested resources that are already cached (reverted)",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjI5MTA1MQ==",
+            "created_at": "2026-11-29T17:07:26Z",
+            "updated_at": "2026-12-02T14:50:17Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc5NjY=",
+                    "name": "topic:core",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9a98f4548b4fc0d44241957ce254d37473e85f04"
+            ]
+        },
+        "125936": {
+            "id": "PR_kwDOAO6SJc8AAAABSxlczQ",
+            "public_id": 125936,
+            "url": "https://github.com/godotengine/godot/pull/125936",
+            "diff_url": "https://github.com/godotengine/godot/pull/125936.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125936.patch",
+            "title": "Fix broken GLTFNode tutorial link",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "U_kgDOCwVuSA",
+            "created_at": "2026-11-29T20:43:44Z",
+            "updated_at": "2026-11-30T14:49:53Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg4Mzk=",
+                    "name": "documentation",
+                    "color": "#ffddff"
+                }
+            ],
+            "commits": [
+                "00fc66ef7ab03117e1bf27a10f92b78971297f3a"
+            ]
+        },
+        "125945": {
+            "id": "PR_kwDOAO6SJc8AAAABS6_axg",
+            "public_id": 125945,
+            "url": "https://github.com/godotengine/godot/pull/125945",
+            "diff_url": "https://github.com/godotengine/godot/pull/125945.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125945.patch",
+            "title": "Fix project manager top buttons collapsing to the left",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
+            "created_at": "2026-11-30T11:56:43Z",
+            "updated_at": "2026-11-30T14:50:50Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg3MzM=",
+                    "name": "usability",
+                    "color": "#447744"
+                }
+            ],
+            "commits": [
+                "93ca71eb4a15560a073a7782f466c142773adc61"
+            ]
+        },
+        "125949": {
+            "id": "PR_kwDOAO6SJc8AAAABS9HX1g",
+            "public_id": 125949,
+            "url": "https://github.com/godotengine/godot/pull/125949",
+            "diff_url": "https://github.com/godotengine/godot/pull/125949.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125949.patch",
+            "title": "Only handle remote shortcuts if the Game view is currently selected",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
+            "created_at": "2026-11-30T14:15:07Z",
+            "updated_at": "2026-12-01T08:50:24Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "ff14ff99cbdffa96ec1db33a8dfa4bfad6ce56ac"
+            ]
+        },
+        "125951": {
+            "id": "PR_kwDOAO6SJc8AAAABS9WFXw",
+            "public_id": 125951,
+            "url": "https://github.com/godotengine/godot/pull/125951",
+            "diff_url": "https://github.com/godotengine/godot/pull/125951.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125951.patch",
+            "title": "Core: Initialize `PerfettoScriptTracer` variables",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE3NDg5Mjky",
+            "created_at": "2026-11-30T14:29:19Z",
+            "updated_at": "2026-11-30T14:49:50Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzI3MzE4Mjcx",
+                    "name": "crash",
+                    "color": "#885544"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc5NjY=",
+                    "name": "topic:core",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "dad26fd8ff1ebe174dfff96e750fd6b8cf1176cf"
+            ]
+        },
+        "125958": {
+            "id": "PR_kwDOAO6SJc8AAAABTACe4g",
+            "public_id": 125958,
+            "url": "https://github.com/godotengine/godot/pull/125958",
+            "diff_url": "https://github.com/godotengine/godot/pull/125958.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125958.patch",
+            "title": "[R128] Fix uint32_t sum overflow.",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
+            "created_at": "2026-11-30T17:13:32Z",
+            "updated_at": "2026-12-01T04:42:35Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwzNzA0NzE3OTU=",
+                    "name": "topic:thirdparty",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9df81242e8b3c21f7369562bf0c5d0294ff54858"
+            ]
+        },
+        "125973": {
+            "id": "PR_kwDOAO6SJc8AAAABTE0pcw",
+            "public_id": 125973,
+            "url": "https://github.com/godotengine/godot/pull/125973",
+            "diff_url": "https://github.com/godotengine/godot/pull/125973.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125973.patch",
+            "title": "CI: Only install `zstandard` on Python < 3.14",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjY3OTEwMA==",
+            "created_at": "2026-11-30T22:41:36Z",
+            "updated_at": "2026-12-01T04:42:31Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgwMDk=",
+                    "name": "topic:buildsystem",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "7aeb90f3a16a3c89b4f22558be259f015875667a"
+            ]
+        },
+        "125986": {
+            "id": "PR_kwDOAO6SJc8AAAABTMyu7g",
+            "public_id": 125986,
+            "url": "https://github.com/godotengine/godot/pull/125986",
+            "diff_url": "https://github.com/godotengine/godot/pull/125986.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125986.patch",
+            "title": "Core: Revert \"Variant destructor/clear skip zeroing Object*\"",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "U_kgDOBe5tvQ",
+            "created_at": "2026-12-01T10:06:36Z",
+            "updated_at": "2026-12-01T20:57:15Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc5NjY=",
+                    "name": "topic:core",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "71e588df8d79d1fb29fc8ad535f854f3b8defb63"
+            ]
+        },
+        "125993": {
+            "id": "PR_kwDOAO6SJc8AAAABTSS_WQ",
+            "public_id": 125993,
+            "url": "https://github.com/godotengine/godot/pull/125993",
+            "diff_url": "https://github.com/godotengine/godot/pull/125993.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125993.patch",
+            "title": "Add touch input support to CollisionShape2D editor",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
+            "created_at": "2026-12-01T15:49:10Z",
+            "updated_at": "2026-12-03T15:23:49Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNjY2NzA4MDU5",
+                    "name": "topic:2d",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "07032a77a4d4503e02fe9570c506b94ec2b0a362"
+            ]
+        },
+        "125995": {
+            "id": "PR_kwDOAO6SJc8AAAABTS87qw",
+            "public_id": 125995,
+            "url": "https://github.com/godotengine/godot/pull/125995",
+            "diff_url": "https://github.com/godotengine/godot/pull/125995.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/125995.patch",
+            "title": "Document `Color(int)` constructor in the class reference",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE4MDAzMg==",
+            "created_at": "2026-12-01T16:28:22Z",
+            "updated_at": "2026-12-02T19:59:43Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg4Mzk=",
+                    "name": "documentation",
+                    "color": "#ffddff"
+                },
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2Ng==",
+                    "name": "enhancement",
+                    "color": "#aaccff"
+                }
+            ],
+            "commits": [
+                "4c758321813c1c4a3d187c0c10ab6efa85623aac"
+            ]
+        },
+        "126004": {
+            "id": "PR_kwDOAO6SJc8AAAABTaK8iQ",
+            "public_id": 126004,
+            "url": "https://github.com/godotengine/godot/pull/126004",
+            "diff_url": "https://github.com/godotengine/godot/pull/126004.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126004.patch",
+            "title": "Clarify the behavior of Light3D static bake mode",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE4MDAzMg==",
+            "created_at": "2026-12-02T00:47:11Z",
+            "updated_at": "2026-12-03T16:06:20Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg4Mzk=",
+                    "name": "documentation",
+                    "color": "#ffddff"
+                },
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2Ng==",
+                    "name": "enhancement",
+                    "color": "#aaccff"
+                }
+            ],
+            "commits": [
+                "01eb590e7fdc434ae2d00610d811372fc96815a0"
+            ]
+        },
+        "126014": {
+            "id": "PR_kwDOAO6SJc8AAAABTjJB5w",
+            "public_id": 126014,
+            "url": "https://github.com/godotengine/godot/pull/126014",
+            "diff_url": "https://github.com/godotengine/godot/pull/126014.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126014.patch",
+            "title": "Revert PackedScene metadata support",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
+            "created_at": "2026-12-02T12:58:32Z",
+            "updated_at": "2026-12-02T18:46:04Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc5NjY=",
+                    "name": "topic:core",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9212719be68b2907edb1bffdcb2d81bc33ce5ff3",
+                "e6de95ff77b681b13b4e968e52dfdf55756c425c",
+                "d20f09a7b4aeaf89dc47f85c1076cc6a08bdf4db",
+                "de1183eb096b38789d9d0c723aa9fa53ed3414f7",
+                "50c856279c5818b707f7804d208d2ad7bede40c9"
+            ]
+        },
+        "126018": {
+            "id": "PR_kwDOAO6SJc8AAAABTlIlgQ",
+            "public_id": 126018,
+            "url": "https://github.com/godotengine/godot/pull/126018",
+            "diff_url": "https://github.com/godotengine/godot/pull/126018.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126018.patch",
+            "title": "Expose `RenderingServer.get_video_adapter_*` functions even without `RenderingDevice`",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
+            "created_at": "2026-12-02T14:56:31Z",
+            "updated_at": "2026-12-03T15:13:44Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgwMDk=",
+                    "name": "topic:buildsystem",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgxMTE=",
+                    "name": "topic:rendering",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "b9db20c98c17eb03bdc9bcf58b8e70d7f5691c01"
+            ]
+        },
+        "126021": {
+            "id": "PR_kwDOAO6SJc8AAAABTm0wIA",
+            "public_id": 126021,
+            "url": "https://github.com/godotengine/godot/pull/126021",
+            "diff_url": "https://github.com/godotengine/godot/pull/126021.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126021.patch",
+            "title": "[.NET] Check `_set` return in fallback path",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjM5MDMwNTk=",
+            "created_at": "2026-12-02T16:36:56Z",
+            "updated_at": "2026-12-02T20:09:02Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWw3MDkyNjk3NzU=",
+                    "name": "topic:dotnet",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "5f91ec81729b6b0ffadf42d58040270f09dc7a01"
+            ]
+        },
+        "126025": {
+            "id": "PR_kwDOAO6SJc8AAAABTnypsQ",
+            "public_id": 126025,
+            "url": "https://github.com/godotengine/godot/pull/126025",
+            "diff_url": "https://github.com/godotengine/godot/pull/126025.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126025.patch",
+            "title": "XR: Clear render region when `Viewport.use_xr` is set to `false`",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE5MTU2MQ==",
+            "created_at": "2026-12-02T17:41:15Z",
+            "updated_at": "2026-12-03T15:11:34Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWw4NjU1ODUwMDA=",
+                    "name": "topic:xr",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "053630ff6a3c0216c043f4387f6a51d4fce0922d"
+            ]
+        },
+        "126041": {
+            "id": "PR_kwDOAO6SJc8AAAABTtIDmQ",
+            "public_id": 126041,
+            "url": "https://github.com/godotengine/godot/pull/126041",
+            "diff_url": "https://github.com/godotengine/godot/pull/126041.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126041.patch",
+            "title": "Fix regressions with shortcuts in the Game view",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
+            "created_at": "2026-12-03T00:35:36Z",
+            "updated_at": "2026-12-03T15:13:46Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "b2bba19e91cfd284c2b207fd7327974f73502fb5"
+            ]
+        },
+        "126056": {
+            "id": "PR_kwDOAO6SJc8AAAABT2qJYA",
+            "public_id": 126056,
+            "url": "https://github.com/godotengine/godot/pull/126056",
+            "diff_url": "https://github.com/godotengine/godot/pull/126056.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126056.patch",
+            "title": "Disable sticky tree items by default on Android editor",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "U_kgDOCouzNQ",
+            "created_at": "2026-12-03T13:22:41Z",
+            "updated_at": "2026-12-03T15:16:55Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc1NjI=",
+                    "name": "platform:android",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "8fb249ba4eb735ee5058c87df21a8a4ea65caa20"
+            ]
+        },
+        "126075": {
+            "id": "PR_kwDOAO6SJc8AAAABT-T03g",
+            "public_id": 126075,
+            "url": "https://github.com/godotengine/godot/pull/126075",
+            "diff_url": "https://github.com/godotengine/godot/pull/126075.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126075.patch",
+            "title": "Revert \"Fix uninstanced scenes not reloading on reimport\"",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
+            "created_at": "2026-12-03T21:33:49Z",
+            "updated_at": "2026-12-03T21:58:55Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWw4OTAzMTA1MDI=",
+                    "name": "topic:import",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "56356289f0755af23d5e81a82df73a5965d9059e"
             ]
         }
     }
