@@ -1,6 +1,24 @@
 {
-    "generated_at": 1796736305702,
+    "generated_at": 1796918230390,
     "log": [
+        "6b1d9928daae3867beddb1110a99468b4b09cf34",
+        "ae0ff10d191b081951da3f32557e5e34a0dee198",
+        "b05456ca643b6c2cff572a2e25b95a94de5a6b51",
+        "7be69ee78bce7d665542d32d121e45008711e3fb",
+        "9fb3147e6ce179714b4c708149a6a9609b1bd3e4",
+        "c0498aae12edecc3cd6808aeb79de24adad683af",
+        "300b860be5d5fed0432169c1e11aad66e3b73500",
+        "a5f9fee36fc1d9b5f1ff0b491d5f45c2f6731f1e",
+        "a2aa2050f15bdd2d35654131070e1ade59d24cf1",
+        "687b6bd55b40e0737035a79bc8e98fadef021a75",
+        "a87a55fe557a764fdf1f9f9f4e952e02b9b4342a",
+        "5938213ebc557615fb989d7f160554293a84fb93",
+        "c345932af365b93417cb6167c0c6bf9bc945fac1",
+        "d123c7853533019cbf13bfb8cdb34c964c414457",
+        "0f51b5fdf9f79d19e67aa343dc3f6b848c6cb761",
+        "8195d7aaf179ad200806fbf013b719e6d88c13d0",
+        "be07d2c68d47bee342bcc82d6b3c02bc68c44fb4",
+        "fe3310e26e3a0b538b36df5eb5009b9daf1de4be",
         "3977c58c202fc13f62a41b0899656714d87844d7",
         "33cd3b968938008ee1d28e687b2d315214b2dc55",
         "7d602a10ada46d95e4f2febb7fc374fcacc4eeb8",
@@ -8016,23 +8034,99 @@
             "4bc7e2b7e8c04577dad9354b973ebf4d3204f15c",
             "85bba1cdca5c69317f1af92e6fd5ce4407e13fb9",
             "76015ce033b403b28fd4521a520d438ce80a71d0"
+        ],
+        "stable": [
+            "6b1d9928daae3867beddb1110a99468b4b09cf34",
+            "ae0ff10d191b081951da3f32557e5e34a0dee198",
+            "b05456ca643b6c2cff572a2e25b95a94de5a6b51",
+            "7be69ee78bce7d665542d32d121e45008711e3fb",
+            "9fb3147e6ce179714b4c708149a6a9609b1bd3e4",
+            "c0498aae12edecc3cd6808aeb79de24adad683af",
+            "300b860be5d5fed0432169c1e11aad66e3b73500",
+            "a5f9fee36fc1d9b5f1ff0b491d5f45c2f6731f1e",
+            "a2aa2050f15bdd2d35654131070e1ade59d24cf1",
+            "687b6bd55b40e0737035a79bc8e98fadef021a75",
+            "a87a55fe557a764fdf1f9f9f4e952e02b9b4342a",
+            "5938213ebc557615fb989d7f160554293a84fb93",
+            "c345932af365b93417cb6167c0c6bf9bc945fac1",
+            "d123c7853533019cbf13bfb8cdb34c964c414457",
+            "0f51b5fdf9f79d19e67aa343dc3f6b848c6cb761",
+            "8195d7aaf179ad200806fbf013b719e6d88c13d0",
+            "be07d2c68d47bee342bcc82d6b3c02bc68c44fb4",
+            "fe3310e26e3a0b538b36df5eb5009b9daf1de4be"
         ]
     },
     "authors": {
-        "MDQ6VXNlcjkxNDk2OA==": {
-            "id": "MDQ6VXNlcjkxNDk2OA==",
-            "user": "m4gr3d",
-            "avatar": "https://avatars.githubusercontent.com/u/914968?u=5f2b0cb28e37393252e96695f2eaa33494930285&v=4",
-            "url": "https://github.com/m4gr3d",
-            "pull_count": 38,
-            "commit_count": 41
-        },
         "MDQ6VXNlcjQ3MDEzMzg=": {
             "id": "MDQ6VXNlcjQ3MDEzMzg=",
             "user": "akien-mga",
             "avatar": "https://avatars.githubusercontent.com/u/4701338?u=4a42fd867f2c449fcc23adf635dd574dae98e6c2&v=4",
             "url": "https://github.com/akien-mga",
             "pull_count": 35,
+            "commit_count": 43
+        },
+        "MDQ6VXNlcjUwMDg0NTAw": {
+            "id": "MDQ6VXNlcjUwMDg0NTAw",
+            "user": "Geometror",
+            "avatar": "https://avatars.githubusercontent.com/u/50084500?u=188e88b24d6994108226c9c94ad225775258d6ef&v=4",
+            "url": "https://github.com/Geometror",
+            "pull_count": 5,
+            "commit_count": 5
+        },
+        "MDQ6VXNlcjQxMzA1NzE1": {
+            "id": "MDQ6VXNlcjQxMzA1NzE1",
+            "user": "StarryWorm",
+            "avatar": "https://avatars.githubusercontent.com/u/41305715?u=a27600b43b5278ada0f7abc144fcb1b615bdef8e&v=4",
+            "url": "https://github.com/StarryWorm",
+            "pull_count": 16,
+            "commit_count": 17
+        },
+        "MDQ6VXNlcjMwNzM5MjM5": {
+            "id": "MDQ6VXNlcjMwNzM5MjM5",
+            "user": "YeldhamDev",
+            "avatar": "https://avatars.githubusercontent.com/u/30739239?u=ccfc0c8ff4c980eb77e097aa72e9ad04749294a9&v=4",
+            "url": "https://github.com/YeldhamDev",
+            "pull_count": 125,
+            "commit_count": 128
+        },
+        "U_kgDOBe5tvQ": {
+            "id": "U_kgDOBe5tvQ",
+            "user": "HolonProduction",
+            "avatar": "https://avatars.githubusercontent.com/u/99511741?u=b7882c94f408976a2f79e8fe6e1ce27fbd48db74&v=4",
+            "url": "https://github.com/HolonProduction",
+            "pull_count": 75,
+            "commit_count": 79
+        },
+        "MDQ6VXNlcjE5MTU2MQ==": {
+            "id": "MDQ6VXNlcjE5MTU2MQ==",
+            "user": "dsnopek",
+            "avatar": "https://avatars.githubusercontent.com/u/191561?v=4",
+            "url": "https://github.com/dsnopek",
+            "pull_count": 23,
+            "commit_count": 24
+        },
+        "MDQ6VXNlcjE2NDY4NzU=": {
+            "id": "MDQ6VXNlcjE2NDY4NzU=",
+            "user": "aaronfranke",
+            "avatar": "https://avatars.githubusercontent.com/u/1646875?u=24618295fece29a0bf5c850faf2555985232f5f2&v=4",
+            "url": "https://github.com/aaronfranke",
+            "pull_count": 47,
+            "commit_count": 48
+        },
+        "MDQ6VXNlcjc2NDU2ODM=": {
+            "id": "MDQ6VXNlcjc2NDU2ODM=",
+            "user": "bruvzg",
+            "avatar": "https://avatars.githubusercontent.com/u/7645683?u=2867ee7fcd920bc19b7d1cbf4b10264b9bbc9326&v=4",
+            "url": "https://github.com/bruvzg",
+            "pull_count": 136,
+            "commit_count": 145
+        },
+        "MDQ6VXNlcjkxNDk2OA==": {
+            "id": "MDQ6VXNlcjkxNDk2OA==",
+            "user": "m4gr3d",
+            "avatar": "https://avatars.githubusercontent.com/u/914968?u=5f2b0cb28e37393252e96695f2eaa33494930285&v=4",
+            "url": "https://github.com/m4gr3d",
+            "pull_count": 38,
             "commit_count": 41
         },
         "MDQ6VXNlcjE4MDAzMg==": {
@@ -8042,14 +8136,6 @@
             "url": "https://github.com/Calinou",
             "pull_count": 60,
             "commit_count": 66
-        },
-        "MDQ6VXNlcjc2NDU2ODM=": {
-            "id": "MDQ6VXNlcjc2NDU2ODM=",
-            "user": "bruvzg",
-            "avatar": "https://avatars.githubusercontent.com/u/7645683?u=2867ee7fcd920bc19b7d1cbf4b10264b9bbc9326&v=4",
-            "url": "https://github.com/bruvzg",
-            "pull_count": 134,
-            "commit_count": 143
         },
         "MDQ6VXNlcjE5MjU5ODk3": {
             "id": "MDQ6VXNlcjE5MjU5ODk3",
@@ -8066,14 +8152,6 @@
             "url": "https://github.com/stuartcarnie",
             "pull_count": 29,
             "commit_count": 31
-        },
-        "MDQ6VXNlcjMwNzM5MjM5": {
-            "id": "MDQ6VXNlcjMwNzM5MjM5",
-            "user": "YeldhamDev",
-            "avatar": "https://avatars.githubusercontent.com/u/30739239?u=ccfc0c8ff4c980eb77e097aa72e9ad04749294a9&v=4",
-            "url": "https://github.com/YeldhamDev",
-            "pull_count": 124,
-            "commit_count": 127
         },
         "MDQ6VXNlcjIyMjMxNzI=": {
             "id": "MDQ6VXNlcjIyMjMxNzI=",
@@ -8099,14 +8177,6 @@
             "pull_count": 1,
             "commit_count": 1
         },
-        "MDQ6VXNlcjE5MTU2MQ==": {
-            "id": "MDQ6VXNlcjE5MTU2MQ==",
-            "user": "dsnopek",
-            "avatar": "https://avatars.githubusercontent.com/u/191561?v=4",
-            "url": "https://github.com/dsnopek",
-            "pull_count": 22,
-            "commit_count": 23
-        },
         "MDQ6VXNlcjM5MDMwNTk=": {
             "id": "MDQ6VXNlcjM5MDMwNTk=",
             "user": "raulsntos",
@@ -8114,14 +8184,6 @@
             "url": "https://github.com/raulsntos",
             "pull_count": 14,
             "commit_count": 14
-        },
-        "U_kgDOBe5tvQ": {
-            "id": "U_kgDOBe5tvQ",
-            "user": "HolonProduction",
-            "avatar": "https://avatars.githubusercontent.com/u/99511741?u=b7882c94f408976a2f79e8fe6e1ce27fbd48db74&v=4",
-            "url": "https://github.com/HolonProduction",
-            "pull_count": 75,
-            "commit_count": 78
         },
         "MDQ6VXNlcjE3NDg5Mjky": {
             "id": "MDQ6VXNlcjE3NDg5Mjky",
@@ -8158,7 +8220,7 @@
         "MDQ6VXNlcjYwMjA3ODE2": {
             "id": "MDQ6VXNlcjYwMjA3ODE2",
             "user": "Synzorasize",
-            "avatar": "https://avatars.githubusercontent.com/u/60207816?v=4",
+            "avatar": "https://avatars.githubusercontent.com/u/60207816?u=806dc9e75b7123a111697eb80de3823694ea3dba&v=4",
             "url": "https://github.com/Synzorasize",
             "pull_count": 12,
             "commit_count": 12
@@ -8306,14 +8368,6 @@
             "url": "https://github.com/jojjolindquist",
             "pull_count": 2,
             "commit_count": 2
-        },
-        "MDQ6VXNlcjE2NDY4NzU=": {
-            "id": "MDQ6VXNlcjE2NDY4NzU=",
-            "user": "aaronfranke",
-            "avatar": "https://avatars.githubusercontent.com/u/1646875?u=24618295fece29a0bf5c850faf2555985232f5f2&v=4",
-            "url": "https://github.com/aaronfranke",
-            "pull_count": 46,
-            "commit_count": 47
         },
         "MDQ6VXNlcjQ5ODYxNzA3": {
             "id": "MDQ6VXNlcjQ5ODYxNzA3",
@@ -8731,14 +8785,6 @@
             "pull_count": 1,
             "commit_count": 1
         },
-        "MDQ6VXNlcjUwMDg0NTAw": {
-            "id": "MDQ6VXNlcjUwMDg0NTAw",
-            "user": "Geometror",
-            "avatar": "https://avatars.githubusercontent.com/u/50084500?u=188e88b24d6994108226c9c94ad225775258d6ef&v=4",
-            "url": "https://github.com/Geometror",
-            "pull_count": 4,
-            "commit_count": 4
-        },
         "U_kgDOBdycNw": {
             "id": "U_kgDOBdycNw",
             "user": "JinLeeGG",
@@ -9050,14 +9096,6 @@
             "url": "https://github.com/madsbangh",
             "pull_count": 1,
             "commit_count": 1
-        },
-        "MDQ6VXNlcjQxMzA1NzE1": {
-            "id": "MDQ6VXNlcjQxMzA1NzE1",
-            "user": "StarryWorm",
-            "avatar": "https://avatars.githubusercontent.com/u/41305715?u=a27600b43b5278ada0f7abc144fcb1b615bdef8e&v=4",
-            "url": "https://github.com/StarryWorm",
-            "pull_count": 15,
-            "commit_count": 16
         },
         "MDQ6VXNlcjE4NTk2MDM1": {
             "id": "MDQ6VXNlcjE4NTk2MDM1",
@@ -11245,6 +11283,242 @@
         }
     },
     "commits": {
+        "6b1d9928daae3867beddb1110a99468b4b09cf34": {
+            "hash": "6b1d9928daae3867beddb1110a99468b4b09cf34",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjQ3MDEzMzg="
+            ],
+            "author_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "committer_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "summary": "Bump version to 4.8-stable \\o/",
+            "body": "400 contributors authored over 2000 commits to bring you this new stable\nbranch, iterating on all areas of the engine to improve stability, user\nexperience, and capabilities.\n\nWe are incredibly grateful to all these contributors, but also to all\nthe end users who help improve Godot by providing feedback, bug reports,\nfunding, and of course shipping amazing games and apps on all platforms!\n\nGodot keeps growing strongly in all segments: professional game studios,\nsmall indies, hobbyists, and education programmes.\n\nAnd we keep following the Godot project's vision to make a great free\nand open source game engine for all people who make games.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "ae0ff10d191b081951da3f32557e5e34a0dee198": {
+            "hash": "ae0ff10d191b081951da3f32557e5e34a0dee198",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjQ3MDEzMzg="
+            ],
+            "author_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "committer_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "summary": "Add changelog for Godot 4.8",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "b05456ca643b6c2cff572a2e25b95a94de5a6b51": {
+            "hash": "b05456ca643b6c2cff572a2e25b95a94de5a6b51",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "committer_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "summary": "Merge pull request #126313 from Geometror/fix-vs-preview-regressions",
+            "body": "Fix VisualShader port preview regressions",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "7be69ee78bce7d665542d32d121e45008711e3fb": {
+            "hash": "7be69ee78bce7d665542d32d121e45008711e3fb",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "committer_raw": "Rémi Verschelde <rverschelde@gmail.com>",
+            "summary": "Merge pull request #126306 from StarryWorm/subviewport-min-size",
+            "body": "Revert changes to `SubViewportContainer:::get_minimum_size()`",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "9fb3147e6ce179714b4c708149a6a9609b1bd3e4": {
+            "hash": "9fb3147e6ce179714b4c708149a6a9609b1bd3e4",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjUwMDg0NTAw"
+            ],
+            "author_raw": "Hendrik Brucker <hendrik.brucker@mail.de>",
+            "committer_raw": "Hendrik Brucker <hendrik.brucker@mail.de>",
+            "summary": "Fix VisualShader port preview regressions",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126313
+        },
+        "c0498aae12edecc3cd6808aeb79de24adad683af": {
+            "hash": "c0498aae12edecc3cd6808aeb79de24adad683af",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjQxMzA1NzE1"
+            ],
+            "author_raw": "Enzo Novoselic <41305715+StarryWorm@users.noreply.github.com>",
+            "committer_raw": "Enzo Novoselic <41305715+StarryWorm@users.noreply.github.com>",
+            "summary": "Revert changes to `SubViewportContainer:::get_minimum_size()`",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126306
+        },
+        "300b860be5d5fed0432169c1e11aad66e3b73500": {
+            "hash": "300b860be5d5fed0432169c1e11aad66e3b73500",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126253 from HolonProduction/rewrite-it-in-kotlin",
+            "body": "GDScript: Fix null dereference in iterator error message",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "a5f9fee36fc1d9b5f1ff0b491d5f45c2f6731f1e": {
+            "hash": "a5f9fee36fc1d9b5f1ff0b491d5f45c2f6731f1e",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126288 from YeldhamDev/oops_meshlib_edition",
+            "body": "Fix typo with the navigation mesh binding in `MeshLibrary`",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "a2aa2050f15bdd2d35654131070e1ade59d24cf1": {
+            "hash": "a2aa2050f15bdd2d35654131070e1ade59d24cf1",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjMwNzM5MjM5"
+            ],
+            "author_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "committer_raw": "Michael Alexsander <michaelalexsander@protonmail.com>",
+            "summary": "Fix typo with the navigation mesh binding in `MeshLibrary`",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126288
+        },
+        "687b6bd55b40e0737035a79bc8e98fadef021a75": {
+            "hash": "687b6bd55b40e0737035a79bc8e98fadef021a75",
+            "is_merge": false,
+            "authored_by": [
+                "U_kgDOBe5tvQ"
+            ],
+            "author_raw": "HolonProduction <holonproduction@gmail.com>",
+            "committer_raw": "HolonProduction <holonproduction@gmail.com>",
+            "summary": "GDScript: Fix null dereference in iterator error message",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126253
+        },
+        "a87a55fe557a764fdf1f9f9f4e952e02b9b4342a": {
+            "hash": "a87a55fe557a764fdf1f9f9f4e952e02b9b4342a",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126245 from dsnopek/update-to-godot-openxr-vendors-521",
+            "body": "Update godot_openxr_vendors (used by Android editor) to 5.2.1-stable",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "5938213ebc557615fb989d7f160554293a84fb93": {
+            "hash": "5938213ebc557615fb989d7f160554293a84fb93",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126229 from bruvzg/no_stat_w",
+            "body": "[macOS] Do not print errors for sub-window progress bars.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "c345932af365b93417cb6167c0c6bf9bc945fac1": {
+            "hash": "c345932af365b93417cb6167c0c6bf9bc945fac1",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126238 from aaronfranke/xatlas-stdlib",
+            "body": "Patch xatlas with missing `<stdlib.h>` header",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "d123c7853533019cbf13bfb8cdb34c964c414457": {
+            "hash": "d123c7853533019cbf13bfb8cdb34c964c414457",
+            "is_merge": true,
+            "authored_by": [],
+            "author_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "committer_raw": "Thaddeus Crews <repiteo@outlook.com>",
+            "summary": "Merge pull request #126227 from bruvzg/no_debug",
+            "body": "Temporarily set `export_debug_symbols` default value to `No`.",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": ""
+        },
+        "0f51b5fdf9f79d19e67aa343dc3f6b848c6cb761": {
+            "hash": "0f51b5fdf9f79d19e67aa343dc3f6b848c6cb761",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE5MTU2MQ=="
+            ],
+            "author_raw": "David Snopek <dsnopek@gmail.com>",
+            "committer_raw": "David Snopek <dsnopek@gmail.com>",
+            "summary": "Update godot_openxr_vendors (used by Android editor) to 5.2.1-stable",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126245
+        },
+        "8195d7aaf179ad200806fbf013b719e6d88c13d0": {
+            "hash": "8195d7aaf179ad200806fbf013b719e6d88c13d0",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjE2NDY4NzU="
+            ],
+            "author_raw": "Aaron Franke <arnfranke@yahoo.com>",
+            "committer_raw": "Aaron Franke <arnfranke@yahoo.com>",
+            "summary": "Patch xatlas with missing `<stdlib.h>` header",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126238
+        },
+        "be07d2c68d47bee342bcc82d6b3c02bc68c44fb4": {
+            "hash": "be07d2c68d47bee342bcc82d6b3c02bc68c44fb4",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjc2NDU2ODM="
+            ],
+            "author_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "committer_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "summary": "[macOS] Do not print errors for sub-window progress bars.",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126229
+        },
+        "fe3310e26e3a0b538b36df5eb5009b9daf1de4be": {
+            "hash": "fe3310e26e3a0b538b36df5eb5009b9daf1de4be",
+            "is_merge": false,
+            "authored_by": [
+                "MDQ6VXNlcjc2NDU2ODM="
+            ],
+            "author_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "committer_raw": "Pāvels Nadtočajevs <7645683+bruvzg@users.noreply.github.com>",
+            "summary": "Temporary set `export_debug_symbols` default value to `No`.",
+            "body": "",
+            "is_cherrypick": false,
+            "cherrypick_hash": "",
+            "pull": 126227
+        },
         "3977c58c202fc13f62a41b0899656714d87844d7": {
             "hash": "3977c58c202fc13f62a41b0899656714d87844d7",
             "is_merge": true,
@@ -34295,7 +34569,7 @@
             "body": "",
             "is_cherrypick": false,
             "cherrypick_hash": "",
-            "pull": 123232
+            "pull": 123248
         },
         "4c65541f597ba5b81df14be70db4c5d84e24ffe5": {
             "hash": "4c65541f597ba5b81df14be70db4c5d84e24ffe5",
@@ -67037,12 +67311,12 @@
             "url": "https://github.com/godotengine/godot/pull/114168",
             "diff_url": "https://github.com/godotengine/godot/pull/114168.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/114168.patch",
-            "title": "Add Code Actions and a few \"Quick Fix\" actions for warnings [reverted]",
+            "title": "Add Code Actions and a few \"Quick Fix\" actions for warnings (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjk5NTc5ODc=",
             "created_at": "2025-12-18T19:07:38Z",
-            "updated_at": "2026-07-21T22:10:55Z",
+            "updated_at": "2026-12-10T10:07:34Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -68565,12 +68839,12 @@
             "url": "https://github.com/godotengine/godot/pull/116751",
             "diff_url": "https://github.com/godotengine/godot/pull/116751.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/116751.patch",
-            "title": "Presort text draw calls (simplified version). (reverted)",
+            "title": "Presort text draw calls (simplified version) (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
             "created_at": "2026-02-25T09:58:13Z",
-            "updated_at": "2026-06-23T07:33:58Z",
+            "updated_at": "2026-12-10T10:05:33Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -69677,12 +69951,12 @@
             "url": "https://github.com/godotengine/godot/pull/117822",
             "diff_url": "https://github.com/godotengine/godot/pull/117822.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/117822.patch",
-            "title": "Implement `internationalization/locale/allow_fallback` [reverted]",
+            "title": "Implement `internationalization/locale/allow_fallback` (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjQ0NTM5MjA0",
             "created_at": "2026-03-25T12:02:14Z",
-            "updated_at": "2026-07-21T17:30:22Z",
+            "updated_at": "2026-12-10T10:07:47Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -69740,12 +70014,12 @@
             "url": "https://github.com/godotengine/godot/pull/117938",
             "diff_url": "https://github.com/godotengine/godot/pull/117938.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/117938.patch",
-            "title": "Implement Feral GameMode integration on Linux [reverted]",
+            "title": "Implement Feral GameMode integration on Linux (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjYwMDI0Njcx",
             "created_at": "2026-03-28T18:19:41Z",
-            "updated_at": "2026-11-19T14:21:10Z",
+            "updated_at": "2026-12-10T10:07:57Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -69988,7 +70262,7 @@
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjUyMzIyNzQ1",
             "created_at": "2026-03-31T18:58:34Z",
-            "updated_at": "2026-09-23T21:46:40Z",
+            "updated_at": "2026-12-09T17:23:19Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -70789,12 +71063,12 @@
             "url": "https://github.com/godotengine/godot/pull/118598",
             "diff_url": "https://github.com/godotengine/godot/pull/118598.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/118598.patch",
-            "title": "GDScript LSP: Convert [color] BBCode to <span> HTML for capable clients",
+            "title": "GDScript LSP: Convert `[color]` BBCode to `<span>` HTML for capable clients",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjc4Njk1MjY2",
             "created_at": "2026-04-15T09:15:37Z",
-            "updated_at": "2026-06-25T13:37:35Z",
+            "updated_at": "2026-12-10T10:08:32Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -74269,12 +74543,12 @@
             "url": "https://github.com/godotengine/godot/pull/119893",
             "diff_url": "https://github.com/godotengine/godot/pull/119893.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/119893.patch",
-            "title": "Editor: Fix Incorrect Implementation in  \"Editor: Fix Tag Overrun Behavior\"",
+            "title": "Editor: Fix Incorrect Implementation in \"Editor: Fix Tag Overrun Behavior\"",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOD-xeiw",
             "created_at": "2026-05-30T06:55:00Z",
-            "updated_at": "2026-06-18T20:34:41Z",
+            "updated_at": "2026-12-10T10:04:53Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -74715,12 +74989,12 @@
             "url": "https://github.com/godotengine/godot/pull/119995",
             "diff_url": "https://github.com/godotengine/godot/pull/119995.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/119995.patch",
-            "title": "Clean Up `x` position calcuation of the `AudioStream` filename in the Inspector",
+            "title": "Clean Up `x` position calculation of the `AudioStream` filename in the Inspector",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOC1emOQ",
             "created_at": "2026-06-03T15:44:55Z",
-            "updated_at": "2026-07-04T16:47:50Z",
+            "updated_at": "2026-12-10T09:24:41Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -76252,12 +76526,12 @@
             "url": "https://github.com/godotengine/godot/pull/120285",
             "diff_url": "https://github.com/godotengine/godot/pull/120285.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120285.patch",
-            "title": "Fix visiblity bugs in `SceneTreeDock._update_create_root_dialog`",
+            "title": "Fix visibility bugs in `SceneTreeDock._update_create_root_dialog`",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOC1emOQ",
             "created_at": "2026-06-14T10:32:18Z",
-            "updated_at": "2026-06-18T20:03:08Z",
+            "updated_at": "2026-12-10T09:24:56Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -77636,12 +77910,12 @@
             "url": "https://github.com/godotengine/godot/pull/120488",
             "diff_url": "https://github.com/godotengine/godot/pull/120488.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120488.patch",
-            "title": "Fix visual glitch with connections lines in `GraphEdit`",
+            "title": "Fix visual glitch with connection lines in `GraphEdit`",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
             "created_at": "2026-06-20T15:50:11Z",
-            "updated_at": "2026-06-23T13:56:59Z",
+            "updated_at": "2026-12-10T10:04:06Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -78118,12 +78392,12 @@
             "url": "https://github.com/godotengine/godot/pull/120556",
             "diff_url": "https://github.com/godotengine/godot/pull/120556.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120556.patch",
-            "title": "Revert \"Presort text draw calls (simplified version).\"",
+            "title": "Revert \"Presort text draw calls (simplified version)\"",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjE3NDg5Mjky",
             "created_at": "2026-06-22T17:08:16Z",
-            "updated_at": "2026-06-22T17:34:15Z",
+            "updated_at": "2026-12-10T10:05:28Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -80281,12 +80555,12 @@
             "url": "https://github.com/godotengine/godot/pull/120786",
             "diff_url": "https://github.com/godotengine/godot/pull/120786.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120786.patch",
-            "title": "Separate particles animation from particles bilboard",
+            "title": "Separate particles animation from particles billboard",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
             "created_at": "2026-06-30T19:39:48Z",
-            "updated_at": "2026-09-03T18:39:24Z",
+            "updated_at": "2026-12-10T09:52:13Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -80485,12 +80759,12 @@
             "url": "https://github.com/godotengine/godot/pull/120795",
             "diff_url": "https://github.com/godotengine/godot/pull/120795.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120795.patch",
-            "title": "Enable scroll hint in the \"Create New *\" dialog for asthetics",
+            "title": "Enable scroll hint in the \"Create New *\" dialog for aesthetics",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
             "created_at": "2026-06-30T22:51:54Z",
-            "updated_at": "2026-07-29T17:25:44Z",
+            "updated_at": "2026-12-10T09:25:12Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -82540,12 +82814,12 @@
             "url": "https://github.com/godotengine/godot/pull/120983",
             "diff_url": "https://github.com/godotengine/godot/pull/120983.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/120983.patch",
-            "title": "Move PhysicServer enums, structs and sub-objects to dedicated files",
+            "title": "Move PhysicsServer enums, structs and sub-objects to dedicated files",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjUyNDY0MjA0",
             "created_at": "2026-07-05T21:06:19Z",
-            "updated_at": "2026-07-08T18:57:30Z",
+            "updated_at": "2026-12-10T09:59:28Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -83555,12 +83829,12 @@
             "url": "https://github.com/godotengine/godot/pull/121101",
             "diff_url": "https://github.com/godotengine/godot/pull/121101.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121101.patch",
-            "title": "Fix wrong accesibility name for next and previous button of EditorPaginator",
+            "title": "Fix wrong accessibility name for next and previous button of EditorPaginator",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjcyODc0Nw==",
             "created_at": "2026-07-08T17:41:11Z",
-            "updated_at": "2026-07-09T18:39:36Z",
+            "updated_at": "2026-12-10T09:25:44Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -84843,12 +85117,12 @@
             "url": "https://github.com/godotengine/godot/pull/121224",
             "diff_url": "https://github.com/godotengine/godot/pull/121224.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121224.patch",
-            "title": "Fix typo not checking got Japanese",
+            "title": "Fix editor font registration for Japanese",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOBz8AzQ",
             "created_at": "2026-07-11T10:58:05Z",
-            "updated_at": "2026-10-08T19:07:26Z",
+            "updated_at": "2026-12-10T10:00:19Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -86123,12 +86397,12 @@
             "url": "https://github.com/godotengine/godot/pull/121358",
             "diff_url": "https://github.com/godotengine/godot/pull/121358.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121358.patch",
-            "title": "[TabContainer] Add check resize/index checks.",
+            "title": "[TabContainer] Add resize/index checks.",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
             "created_at": "2026-07-14T06:19:46Z",
-            "updated_at": "2026-07-14T17:02:33Z",
+            "updated_at": "2026-12-10T10:02:40Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -86819,7 +87093,7 @@
             "is_draft": false,
             "authored_by": "U_kgDOBe5tvQ",
             "created_at": "2026-07-15T15:37:38Z",
-            "updated_at": "2026-07-15T17:00:44Z",
+            "updated_at": "2026-12-09T13:30:01Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -88159,12 +88433,12 @@
             "url": "https://github.com/godotengine/godot/pull/121530",
             "diff_url": "https://github.com/godotengine/godot/pull/121530.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121530.patch",
-            "title": "Fix non-float `ARRAY_CUSTOM*` discarding green and blue channels in compatability renderer",
+            "title": "Fix non-float `ARRAY_CUSTOM*` discarding green and blue channels in compatibility renderer",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOBq01PA",
             "created_at": "2026-07-18T12:23:49Z",
-            "updated_at": "2026-07-20T16:05:11Z",
+            "updated_at": "2026-12-10T09:26:28Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -89500,12 +89774,12 @@
             "url": "https://github.com/godotengine/godot/pull/121642",
             "diff_url": "https://github.com/godotengine/godot/pull/121642.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121642.patch",
-            "title": "Fix  GDExtension interface type mismatch between source file and json file about script instance.",
+            "title": "Fix GDExtension interface type mismatch between source file and JSON file about script instance.",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjYxNjI0NTU4",
             "created_at": "2026-07-22T15:53:51Z",
-            "updated_at": "2026-07-24T14:25:50Z",
+            "updated_at": "2026-12-10T10:05:02Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -89675,12 +89949,12 @@
             "url": "https://github.com/godotengine/godot/pull/121661",
             "diff_url": "https://github.com/godotengine/godot/pull/121661.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121661.patch",
-            "title": "Prevent using struct with name of an existed function in shaders",
+            "title": "Prevent using struct with name of an existing function in shaders",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwMzYxNzY=",
             "created_at": "2026-07-23T03:39:37Z",
-            "updated_at": "2026-07-31T19:27:39Z",
+            "updated_at": "2026-12-10T10:03:34Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -90184,12 +90458,12 @@
             "url": "https://github.com/godotengine/godot/pull/121703",
             "diff_url": "https://github.com/godotengine/godot/pull/121703.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121703.patch",
-            "title": "Fix inpector properties overlapping their left containers",
+            "title": "Fix inspector properties overlapping their left containers",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
             "created_at": "2026-07-24T01:09:38Z",
-            "updated_at": "2026-10-02T15:18:09Z",
+            "updated_at": "2026-12-10T09:52:03Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -90757,12 +91031,12 @@
             "url": "https://github.com/godotengine/godot/pull/121770",
             "diff_url": "https://github.com/godotengine/godot/pull/121770.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121770.patch",
-            "title": "mbedTLS: Ignore TLSv1.3 session ticket during poll/hanshake",
+            "title": "mbedTLS: Ignore TLSv1.3 session ticket during poll/handshake",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjE2ODc5MTg=",
             "created_at": "2026-07-25T18:15:38Z",
-            "updated_at": "2026-08-06T09:03:31Z",
+            "updated_at": "2026-12-10T09:25:52Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -90980,12 +91254,12 @@
             "url": "https://github.com/godotengine/godot/pull/121789",
             "diff_url": "https://github.com/godotengine/godot/pull/121789.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121789.patch",
-            "title": "[`GDScriptAnalyzer`] Don't error on subscript access for `Dictionary` with `Variant`-typed key",
+            "title": "[GDScriptAnalyzer] Don't error on subscript access for `Dictionary` with `Variant`-typed key",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjkyODMwOTg=",
             "created_at": "2026-07-26T08:31:55Z",
-            "updated_at": "2026-07-27T17:59:47Z",
+            "updated_at": "2026-12-10T10:10:02Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -92752,13 +93026,18 @@
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjE2NTIxMzM5",
             "created_at": "2026-07-30T21:58:19Z",
-            "updated_at": "2026-12-06T11:01:39Z",
+            "updated_at": "2026-12-09T05:38:41Z",
             "target_branch": "master",
             "labels": [
                 {
                     "id": "MDU6TGFiZWw3MzMzMDA2NA==",
                     "name": "bug",
                     "color": "#ff6055"
+                },
+                {
+                    "id": "LA_kwDOAO6SJc8AAAACjMoaZQ",
+                    "name": "cherrypick:4.7",
+                    "color": "#446699"
                 },
                 {
                     "id": "MDU6TGFiZWwyNzkwOTgxMTE=",
@@ -92936,12 +93215,12 @@
             "url": "https://github.com/godotengine/godot/pull/121974",
             "diff_url": "https://github.com/godotengine/godot/pull/121974.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/121974.patch",
-            "title": "Jolt Physics: MinGW32 defines __STDCPP_DEFAULT_NEW_ALIGNMENT__  as 16 but its allocations are 8 byte aligned",
+            "title": "Jolt Physics: MinGW32 defines `__STDCPP_DEFAULT_NEW_ALIGNMENT__` as 16 but its allocations are 8 byte aligned",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjE2MjE2OTM=",
             "created_at": "2026-07-31T13:08:40Z",
-            "updated_at": "2026-07-31T19:52:17Z",
+            "updated_at": "2026-12-10T10:05:12Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -97723,12 +98002,12 @@
             "url": "https://github.com/godotengine/godot/pull/122550",
             "diff_url": "https://github.com/godotengine/godot/pull/122550.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/122550.patch",
-            "title": "Update older link of town truck to the new version in the asset store.",
+            "title": "Update older link of Truck Town to the new version in the asset store.",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjI5MTA1MQ==",
             "created_at": "2026-08-18T15:37:28Z",
-            "updated_at": "2026-10-02T15:17:06Z",
+            "updated_at": "2026-12-10T10:02:59Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -100966,12 +101245,12 @@
             "url": "https://github.com/godotengine/godot/pull/122883",
             "diff_url": "https://github.com/godotengine/godot/pull/122883.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/122883.patch",
-            "title": "NoisePreview: Fix preview not updaing after \"3D\" toggle change",
+            "title": "NoisePreview: Fix preview not updating after \"3D\" toggle change",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "U_kgDOC1emOQ",
             "created_at": "2026-08-27T12:18:11Z",
-            "updated_at": "2026-10-02T15:17:23Z",
+            "updated_at": "2026-12-10T09:24:07Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -104113,12 +104392,12 @@
             "url": "https://github.com/godotengine/godot/pull/123161",
             "diff_url": "https://github.com/godotengine/godot/pull/123161.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/123161.patch",
-            "title": "Dont reload builtin live scripts when connecting signals",
+            "title": "Don't reload built-in live scripts when connecting signals",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjc1Mzg2ODYy",
             "created_at": "2026-09-03T22:32:15Z",
-            "updated_at": "2026-10-12T15:06:18Z",
+            "updated_at": "2026-12-10T10:04:24Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -104621,40 +104900,6 @@
                 "4c65541f597ba5b81df14be70db4c5d84e24ffe5"
             ]
         },
-        "123232": {
-            "id": "PR_kwDOAO6SJc8AAAABCXCHmA",
-            "public_id": 123232,
-            "url": "https://github.com/godotengine/godot/pull/123232",
-            "diff_url": "https://github.com/godotengine/godot/pull/123232.diff",
-            "patch_url": "https://github.com/godotengine/godot/pull/123232.patch",
-            "title": "Introduce dedicated lint pass for GDScript to isolate warnings",
-            "state": "MERGED",
-            "is_draft": false,
-            "authored_by": "U_kgDOBe5tvQ",
-            "created_at": "2026-09-05T22:33:00Z",
-            "updated_at": "2026-09-08T15:26:02Z",
-            "target_branch": "master",
-            "labels": [
-                {
-                    "id": "MDU6TGFiZWwyNzkwOTcxNjI=",
-                    "name": "discussion",
-                    "color": "#ccaaff"
-                },
-                {
-                    "id": "MDU6TGFiZWw3MzMzMDA2Ng==",
-                    "name": "enhancement",
-                    "color": "#aaccff"
-                },
-                {
-                    "id": "MDU6TGFiZWwyNzkwOTgwODI=",
-                    "name": "topic:gdscript",
-                    "color": "#ffee88"
-                }
-            ],
-            "commits": [
-                "776bf054c322d0e55529054fb44ad0d195dd7f61"
-            ]
-        },
         "123233": {
             "id": "PR_kwDOAO6SJc8AAAABCXE9Xw",
             "public_id": 123233,
@@ -104899,7 +105144,8 @@
                 }
             ],
             "commits": [
-                "a38846d385c4bd6cb014d50bf83f766068c9fe1a"
+                "a38846d385c4bd6cb014d50bf83f766068c9fe1a",
+                "776bf054c322d0e55529054fb44ad0d195dd7f61"
             ]
         },
         "123252": {
@@ -106447,12 +106693,12 @@
             "url": "https://github.com/godotengine/godot/pull/123433",
             "diff_url": "https://github.com/godotengine/godot/pull/123433.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/123433.patch",
-            "title": "Fix editor's bottom panel top margin when switching to a RTL language",
+            "title": "Fix editor's bottom panel top margin when switching to an RTL language",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
             "created_at": "2026-09-11T20:26:57Z",
-            "updated_at": "2026-10-12T15:06:30Z",
+            "updated_at": "2026-12-10T10:04:41Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -106642,12 +106888,12 @@
             "url": "https://github.com/godotengine/godot/pull/123448",
             "diff_url": "https://github.com/godotengine/godot/pull/123448.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/123448.patch",
-            "title": "[.NET]: Use correct underlying type when marshalling enum `Error`",
+            "title": "[.NET] Use correct underlying type when marshaling enum `Error`",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjIyNDcxMjk2",
             "created_at": "2026-09-12T14:40:33Z",
-            "updated_at": "2026-09-15T23:10:59Z",
+            "updated_at": "2026-12-10T09:24:26Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -107777,12 +108023,12 @@
             "url": "https://github.com/godotengine/godot/pull/123562",
             "diff_url": "https://github.com/godotengine/godot/pull/123562.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/123562.patch",
-            "title": "Web: Dont wait for audio thread to finish if it never started",
+            "title": "Web: Don't wait for audio thread to finish if it never started",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjE3NzYwNDQ=",
             "created_at": "2026-09-16T18:41:20Z",
-            "updated_at": "2026-09-17T18:03:57Z",
+            "updated_at": "2026-12-10T10:04:17Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -114415,12 +114661,12 @@
             "url": "https://github.com/godotengine/godot/pull/124272",
             "diff_url": "https://github.com/godotengine/godot/pull/124272.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/124272.patch",
-            "title": "Check if a remote resource exists localy before handling it",
+            "title": "Check if a remote resource exists locally before handling it",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
             "created_at": "2026-10-08T00:30:22Z",
-            "updated_at": "2026-10-14T19:58:59Z",
+            "updated_at": "2026-12-10T09:25:31Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -116337,12 +116583,12 @@
             "url": "https://github.com/godotengine/godot/pull/124447",
             "diff_url": "https://github.com/godotengine/godot/pull/124447.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/124447.patch",
-            "title": "Fix children of instanced nodes not being reset when editing is disabled [reverted]",
+            "title": "Fix children of instanced nodes not being reset when editing is disabled (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
             "created_at": "2026-10-13T20:28:22Z",
-            "updated_at": "2026-11-02T15:07:39Z",
+            "updated_at": "2026-12-10T10:06:11Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -117595,12 +117841,12 @@
             "url": "https://github.com/godotengine/godot/pull/124572",
             "diff_url": "https://github.com/godotengine/godot/pull/124572.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/124572.patch",
-            "title": "Fix incorrect icons being shown for shaders parameters after opening visual shader editor",
+            "title": "Fix incorrect icons being shown for shader parameters after opening visual shader editor",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjQxMjU1NDU3",
             "created_at": "2026-10-17T10:47:41Z",
-            "updated_at": "2026-10-19T20:57:44Z",
+            "updated_at": "2026-12-10T10:03:57Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -124904,12 +125150,12 @@
             "url": "https://github.com/godotengine/godot/pull/125306",
             "diff_url": "https://github.com/godotengine/godot/pull/125306.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125306.patch",
-            "title": "Amend `ProjectSettings::global_class_list` instead of replacing it when a new `.pkg` is mounted",
+            "title": "Amend `ProjectSettings::global_class_list` instead of replacing it when a new `.pck` is mounted",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjIzMDgxNjc=",
             "created_at": "2026-11-09T23:26:10Z",
-            "updated_at": "2026-11-16T19:05:50Z",
+            "updated_at": "2026-12-10T10:03:13Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -125454,12 +125700,12 @@
             "url": "https://github.com/godotengine/godot/pull/125360",
             "diff_url": "https://github.com/godotengine/godot/pull/125360.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125360.patch",
-            "title": "Fix PhysicalBone3D joint constrains revert",
+            "title": "Fix PhysicalBone3D joint constraints revert",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
             "created_at": "2026-11-11T13:35:50Z",
-            "updated_at": "2026-11-26T23:51:05Z",
+            "updated_at": "2026-12-10T09:59:38Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -125809,12 +126055,12 @@
             "url": "https://github.com/godotengine/godot/pull/125403",
             "diff_url": "https://github.com/godotengine/godot/pull/125403.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125403.patch",
-            "title": "Clear pending tree select when menu opens [reverted]",
+            "title": "Clear pending tree select when menu opens (reverted)",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjIyMjMxNzI=",
             "created_at": "2026-11-12T13:50:23Z",
-            "updated_at": "2026-11-16T17:38:22Z",
+            "updated_at": "2026-12-10T10:06:47Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -127333,12 +127579,12 @@
             "url": "https://github.com/godotengine/godot/pull/125564",
             "diff_url": "https://github.com/godotengine/godot/pull/125564.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125564.patch",
-            "title": "XRHandTracker: Zero-initialise hand joint flags",
+            "title": "XRHandTracker: Zero-initialize hand joint flags",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjkwNTkxMQ==",
             "created_at": "2026-11-17T13:40:03Z",
-            "updated_at": "2026-11-19T14:20:53Z",
+            "updated_at": "2026-12-10T10:04:33Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -127916,12 +128162,12 @@
             "url": "https://github.com/godotengine/godot/pull/125656",
             "diff_url": "https://github.com/godotengine/godot/pull/125656.diff",
             "patch_url": "https://github.com/godotengine/godot/pull/125656.patch",
-            "title": "Metal: ensure synchronisation fences carry across command buffers",
+            "title": "Metal: ensure synchronization fences carry across command buffers",
             "state": "MERGED",
             "is_draft": false,
             "authored_by": "MDQ6VXNlcjUyODUy",
             "created_at": "2026-11-20T04:46:51Z",
-            "updated_at": "2026-11-23T19:54:43Z",
+            "updated_at": "2026-12-10T09:28:58Z",
             "target_branch": "master",
             "labels": [
                 {
@@ -129920,6 +130166,303 @@
             ],
             "commits": [
                 "33cd3b968938008ee1d28e687b2d315214b2dc55"
+            ]
+        },
+        "126227": {
+            "id": "PR_kwDOAO6SJc8AAAABVED2hA",
+            "public_id": 126227,
+            "url": "https://github.com/godotengine/godot/pull/126227",
+            "diff_url": "https://github.com/godotengine/godot/pull/126227.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126227.patch",
+            "title": "Temporarily set `export_debug_symbols` default value to `No`.",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
+            "created_at": "2026-12-08T08:14:53Z",
+            "updated_at": "2026-12-08T18:16:57Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2Ng==",
+                    "name": "enhancement",
+                    "color": "#aaccff"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyOTA5OTAwODUw",
+                    "name": "topic:export",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwyODM1MTg3MzM=",
+                    "name": "usability",
+                    "color": "#447744"
+                }
+            ],
+            "commits": [
+                "fe3310e26e3a0b538b36df5eb5009b9daf1de4be"
+            ]
+        },
+        "126229": {
+            "id": "PR_kwDOAO6SJc8AAAABVEMqNQ",
+            "public_id": 126229,
+            "url": "https://github.com/godotengine/godot/pull/126229",
+            "diff_url": "https://github.com/godotengine/godot/pull/126229.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126229.patch",
+            "title": "[macOS] Do not print errors for sub-window progress bars.",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjc2NDU2ODM=",
+            "created_at": "2026-12-08T08:24:32Z",
+            "updated_at": "2026-12-08T18:17:00Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc3ODA=",
+                    "name": "platform:macos",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "MDU6TGFiZWwxNzMyNzIwNzc5",
+                    "name": "topic:gui",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "be07d2c68d47bee342bcc82d6b3c02bc68c44fb4"
+            ]
+        },
+        "126238": {
+            "id": "PR_kwDOAO6SJc8AAAABVIRoAA",
+            "public_id": 126238,
+            "url": "https://github.com/godotengine/godot/pull/126238",
+            "diff_url": "https://github.com/godotengine/godot/pull/126238.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126238.patch",
+            "title": "Patch xatlas with missing `<stdlib.h>` header",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE2NDY4NzU=",
+            "created_at": "2026-12-08T12:51:36Z",
+            "updated_at": "2026-12-09T07:21:58Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "LA_kwDOAO6SJc8AAAACUZq8lQ",
+                    "name": "cherrypick:4.6",
+                    "color": "#446699"
+                },
+                {
+                    "id": "LA_kwDOAO6SJc8AAAACjMoaZQ",
+                    "name": "cherrypick:4.7",
+                    "color": "#446699"
+                },
+                {
+                    "id": "MDU6TGFiZWwzNzA0NzE3OTU=",
+                    "name": "topic:thirdparty",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "8195d7aaf179ad200806fbf013b719e6d88c13d0"
+            ]
+        },
+        "126245": {
+            "id": "PR_kwDOAO6SJc8AAAABVJ7V3g",
+            "public_id": 126245,
+            "url": "https://github.com/godotengine/godot/pull/126245",
+            "diff_url": "https://github.com/godotengine/godot/pull/126245.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126245.patch",
+            "title": "Update godot_openxr_vendors (used by Android editor) to 5.2.1-stable",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjE5MTU2MQ==",
+            "created_at": "2026-12-08T14:30:56Z",
+            "updated_at": "2026-12-08T18:17:01Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTc1NjI=",
+                    "name": "platform:android",
+                    "color": "#e4e4e4"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWw4NjU1ODUwMDA=",
+                    "name": "topic:xr",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "0f51b5fdf9f79d19e67aa343dc3f6b848c6cb761"
+            ]
+        },
+        "126253": {
+            "id": "PR_kwDOAO6SJc8AAAABVNpxVw",
+            "public_id": 126253,
+            "url": "https://github.com/godotengine/godot/pull/126253",
+            "diff_url": "https://github.com/godotengine/godot/pull/126253.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126253.patch",
+            "title": "GDScript: Fix null dereference in iterator error message",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "U_kgDOBe5tvQ",
+            "created_at": "2026-12-08T18:13:01Z",
+            "updated_at": "2026-12-09T19:04:54Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzI3MzE4Mjcx",
+                    "name": "crash",
+                    "color": "#885544"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgwODI=",
+                    "name": "topic:gdscript",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "687b6bd55b40e0737035a79bc8e98fadef021a75"
+            ]
+        },
+        "126288": {
+            "id": "PR_kwDOAO6SJc8AAAABVeLwTw",
+            "public_id": 126288,
+            "url": "https://github.com/godotengine/godot/pull/126288",
+            "diff_url": "https://github.com/godotengine/godot/pull/126288.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126288.patch",
+            "title": "Fix typo with the navigation mesh binding in `MeshLibrary`",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjMwNzM5MjM5",
+            "created_at": "2026-12-09T14:57:14Z",
+            "updated_at": "2026-12-09T19:18:00Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNjY2NzA4Mjg5",
+                    "name": "topic:3d",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "a2aa2050f15bdd2d35654131070e1ade59d24cf1"
+            ]
+        },
+        "126306": {
+            "id": "PR_kwDOAO6SJc8AAAABVjb41Q",
+            "public_id": 126306,
+            "url": "https://github.com/godotengine/godot/pull/126306",
+            "diff_url": "https://github.com/godotengine/godot/pull/126306.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126306.patch",
+            "title": "Revert changes to `SubViewportContainer::get_minimum_size()`",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjQxMzA1NzE1",
+            "created_at": "2026-12-09T20:12:46Z",
+            "updated_at": "2026-12-10T09:51:52Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwxNzMyNzIwNzc5",
+                    "name": "topic:gui",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "c0498aae12edecc3cd6808aeb79de24adad683af"
+            ]
+        },
+        "126313": {
+            "id": "PR_kwDOAO6SJc8AAAABVoTZBg",
+            "public_id": 126313,
+            "url": "https://github.com/godotengine/godot/pull/126313",
+            "diff_url": "https://github.com/godotengine/godot/pull/126313.diff",
+            "patch_url": "https://github.com/godotengine/godot/pull/126313.patch",
+            "title": "Fix VisualShader port preview regressions",
+            "state": "MERGED",
+            "is_draft": false,
+            "authored_by": "MDQ6VXNlcjUwMDg0NTAw",
+            "created_at": "2026-12-10T02:53:09Z",
+            "updated_at": "2026-12-10T08:56:28Z",
+            "target_branch": "master",
+            "labels": [
+                {
+                    "id": "MDU6TGFiZWw3MzMzMDA2NA==",
+                    "name": "bug",
+                    "color": "#ff6055"
+                },
+                {
+                    "id": "MDU6TGFiZWwxMzMyMzAzMTE5",
+                    "name": "regression",
+                    "color": "#ff63ac"
+                },
+                {
+                    "id": "MDU6TGFiZWwyNzkwOTgyMTk=",
+                    "name": "topic:editor",
+                    "color": "#ffee88"
+                },
+                {
+                    "id": "MDU6TGFiZWwxNjA5NDQyMDYy",
+                    "name": "topic:shaders",
+                    "color": "#ffee88"
+                }
+            ],
+            "commits": [
+                "9fb3147e6ce179714b4c708149a6a9609b1bd3e4"
             ]
         }
     }

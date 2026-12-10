@@ -1,9 +1,8 @@
 {
     "name": "4.8",
-    "git_tag": "master",
-    "ref": "3977c58c202fc13f62a41b0899656714d87844d7",
+    "ref": "4.8-stable",
     "from_ref": "4.7-stable",
-    "article": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/",
+    "article": "https://godotengine.org/releases/4.8/",
 
     "releases": [
         {
@@ -95,6 +94,12 @@
             "ref": "3977c58c202fc13f62a41b0899656714d87844d7",
             "from_ref": "5ba7e0ac415f3c73859c42241a0c4c174f7d29a1",
             "article": "https://godotengine.org/article/release-candidate-godot-4-8-rc-3/"
+        },
+        {
+            "name": "stable",
+            "ref": "4.8-stable",
+            "from_ref": "3977c58c202fc13f62a41b0899656714d87844d7",
+            "article": "https://godotengine.org/releases/4.8/"
         }
     ]
 }
