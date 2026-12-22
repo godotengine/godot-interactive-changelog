@@ -1,0 +1,16 @@
+{
+    "name": "4.9",
+    "git_tag": "master",
+    "ref": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+    "from_ref": "4.8-stable",
+    "article": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/",
+
+    "releases": [
+        {
+            "name": "dev1",
+            "ref": "1d0a6fe97e8e19781f4915dafa6f745f795ce73e",
+            "from_ref": "4.8-stable",
+            "article": "https://godotengine.org/article/dev-snapshot-godot-4-9-dev-1/"
+        }
+    ]
+}
